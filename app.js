@@ -260,6 +260,7 @@
           h('button', { class: 'chip', onclick: function () { go('#/progress'); } }, '📊 Progress'),
           h('button', { class: 'chip', onclick: function () { go('#/resources'); } }, '📚 FAA Resources'),
           h('button', { class: 'chip', onclick: function () { go('#/settings'); } }, '⚙️ Settings')),
+        resumeTile(),
         tiles,
         h('footer', { class: 'foot' },
           h('a', { href: feedbackUrl(), target: '_blank', rel: 'noopener' }, '💬 Send feedback or report an error'),
@@ -330,6 +331,30 @@
       h('button', { class: 'btn danger', onclick: function () {
         if (confirm('Delete this deck? Its cards stay in your other decks.')) { Core.deleteCustomDeck(state, deckId); save(); go('#/mydecks'); }
       } }, '🗑 Delete deck'));
+  }
+
+  // Most recent unfinished study session in any deck, for the Continue button on home
+  function latestAnySession() {
+    var best = null;
+    Object.keys(state.sessions).forEach(function (key) {
+      var deckId = key.slice(0, key.indexOf('|'));
+      var info = deckInfo(deckId);
+      if (!info) return;   // deck was deleted
+      var s = Core.getSession(state, key, deckValidIds(deckId));
+      if (!s || s.index === 0) return;
+      if (!best || (s.t || 0) > (best.s.t || 0)) best = { deckId: deckId, info: info, s: s, mode: key.slice(deckId.length + 1) };
+    });
+    return best;
+  }
+
+  function resumeTile() {
+    var last = latestAnySession();
+    if (!last) return null;
+    return h('button', { class: 'card continue', onclick: function () {
+      go('#/study/' + last.deckId + '/' + encodeURIComponent(last.mode) + '/' + last.s.index);
+    } },
+      h('div', { class: 'cat-title', text: '▶ Continue: ' + last.info.icon + ' ' + last.info.title }),
+      h('div', { class: 'muted small', text: modeLabel(last.mode) + ' · card ' + (last.s.index + 1) + ' of ' + last.s.order.length }));
   }
 
   // Most recent unfinished session in this deck, for the "Continue" button
