@@ -145,3 +145,9 @@ select.search { margin: 6px 0 10px; }
 }
 
 .w.hl { background: rgba(255, 200, 60, 0.45); border-radius: 3px; }
+
+/* My decks: chips under a card, and search results with their chips */
+.deck-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0; }
+.deck-picker .chip.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+.result { margin-bottom: 8px; }
+.result .deck-picker { margin: 4px 2px 0; }

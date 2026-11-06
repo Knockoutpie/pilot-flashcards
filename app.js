@@ -241,6 +241,7 @@
     CFI_IDS.forEach(function (id) { cfi.reviewed += byId[id].reviewed; cfi.total += byId[id].total; });
     var tiles = [];
     data.decks.forEach(function (d) {
+      if (d.hidden) return;
       if (CFI_IDS.indexOf(d.id) !== -1) {
         if (d.id === CFI_IDS[0]) tiles.push(deckTile('🎓 CFI Certificate', 'FOI · Acronyms · Regulations', cfi.reviewed, cfi.total, function () { go('#/cfi'); }));
         return;
@@ -255,6 +256,7 @@
       h('main', { class: 'content' },
         h('nav', { class: 'quick' },
           h('button', { class: 'chip', onclick: function () { go('#/search'); } }, '🔍 Search'),
+          h('button', { class: 'chip', onclick: function () { go('#/mydecks'); } }, '🗂️ My Decks'),
           h('button', { class: 'chip', onclick: function () { go('#/progress'); } }, '📊 Progress'),
           h('button', { class: 'chip', onclick: function () { go('#/resources'); } }, '📚 FAA Resources'),
           h('button', { class: 'chip', onclick: function () { go('#/settings'); } }, '⚙️ Settings')),
@@ -279,10 +281,55 @@
     ]);
   }
 
+  // Built-in decks come from cards.json; the user's own decks come from state.custom
+  function deckInfo(deckId) {
+    if (Core.isCustomId(deckId)) {
+      var c = state.custom[deckId];
+      return c ? { id: deckId, icon: '🗂️', title: c.title, subtitle: 'My deck' } : null;
+    }
+    return idx.deckById[deckId] || null;
+  }
+
+  function deckCards(deckId) {
+    return Core.isCustomId(deckId) ? Core.customDeckCards(state, idx, deckId) : (idx.byDeck[deckId] || []);
+  }
+
   function deckValidIds(deckId) {
     var ok = {};
-    idx.byDeck[deckId].forEach(function (c) { ok[c.id] = true; });
+    deckCards(deckId).forEach(function (c) { ok[c.id] = true; });
     return ok;
+  }
+
+  // Chips for adding or removing this card from each of the user's decks
+  function deckPicker(card, onchange) {
+    var holding = Core.decksHolding(state, card.id);
+    var chips = Object.keys(state.custom).map(function (id) {
+      var on = holding.indexOf(id) !== -1;
+      return h('button', { class: 'chip' + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false', onclick: function () {
+        if (on) Core.removeFromCustomDeck(state, id, card.id); else Core.addToCustomDeck(state, id, card.id);
+        save(); onchange();
+      } }, (on ? '✓ ' : '+ ') + state.custom[id].title);
+    });
+    chips.push(h('button', { class: 'chip', onclick: function () {
+      var name = window.prompt('Name for the new deck:', 'My deck');
+      if (name === null) return;
+      var id = Core.createCustomDeck(state, name);
+      Core.addToCustomDeck(state, id, card.id);
+      save(); onchange();
+    } }, '+ New deck…'));
+    return h('div', { class: 'deck-picker' },
+      h('span', { class: 'muted tiny', text: 'My decks:' }), chips);
+  }
+
+  // Clear or delete one of the user's own decks (built-in decks have neither)
+  function customActions(deckId) {
+    return h('div', { class: 'row2' },
+      h('button', { class: 'btn', onclick: function () {
+        if (confirm('Remove all cards from this deck? The cards stay in your other decks.')) { Core.clearCustomDeck(state, deckId); save(); route(); }
+      } }, '🧹 Clear deck'),
+      h('button', { class: 'btn danger', onclick: function () {
+        if (confirm('Delete this deck? Its cards stay in your other decks.')) { Core.deleteCustomDeck(state, deckId); save(); go('#/mydecks'); }
+      } }, '🗑 Delete deck'));
   }
 
   // Most recent unfinished session in this deck, for the "Continue" button
@@ -298,9 +345,9 @@
   }
 
   function viewDeck(deckId) {
-    var deck = idx.deckById[deckId];
+    var deck = deckInfo(deckId);
     if (!deck) return go('#/');
-    var cards = idx.byDeck[deckId];
+    var cards = deckCards(deckId);
     var marked = Core.countIn(cards, state.marked);
     var reviewed = Core.countIn(cards, state.reviewed);
     var cont = latestSession(deckId);
@@ -318,8 +365,9 @@
         h('button', { class: 'card', disabled: marked === 0, onclick: function () { startStudy(deckId, 'review'); } },
           h('div', { class: 'cat-title', text: '⭐ Marked for Review' }),
           h('div', { class: 'muted small', text: marked + ' cards marked' })),
-        h('button', { class: 'card', onclick: function () { go('#/search?deck=' + deckId); } },
-          h('div', { class: 'cat-title', text: '🔍 Search this rating' })),
+        h('button', { class: 'card', onclick: function () { go(Core.isCustomId(deckId) ? '#/search' : '#/search?deck=' + deckId); } },
+          h('div', { class: 'cat-title', text: Core.isCustomId(deckId) ? '🔍 Search all decks to add cards' : '🔍 Search this rating' })),
+        Core.isCustomId(deckId) ? customActions(deckId) : null,
         h('h2', { class: 'section', text: 'Topics' }),
         Core.categoriesFor(cards).map(function (cat) {
           var catCards = cards.filter(function (c) { return c.category === cat.name; });
@@ -334,19 +382,19 @@
 
   // Buttons on the deck page always start fresh (a new shuffle for Random)
   function startStudy(deckId, mode) {
-    var order = Core.cardsForMode(idx.byDeck[deckId], mode, state).map(function (c) { return c.id; });
+    var order = Core.cardsForMode(deckCards(deckId), mode, state).map(function (c) { return c.id; });
     Core.putSession(state, Core.studyKey(deckId, mode), order, 0, now());
     save();
     go('#/study/' + deckId + '/' + encodeURIComponent(mode) + '/0');
   }
 
   function viewStudy(deckId, mode, startIndex) {
-    var deck = idx.deckById[deckId];
+    var deck = deckInfo(deckId);
     if (!deck) return go('#/');
     var key = Core.studyKey(deckId, mode);
     var session = Core.getSession(state, key, deckValidIds(deckId));
     if (!session) {   // deep link with no saved session: build one
-      session = Core.putSession(state, key, Core.cardsForMode(idx.byDeck[deckId], mode, state).map(function (c) { return c.id; }), 0, now());
+      session = Core.putSession(state, key, Core.cardsForMode(deckCards(deckId), mode, state).map(function (c) { return c.id; }), 0, now());
       save();
     }
     var order = session.order;
@@ -419,19 +467,26 @@
         h('div', { class: 'answer-text' }, lines));
     }
 
-    var qSpans = [], aSpans = [];
+    var qSpans = [], aSpans = [], pickerEl = null;
+    function refreshPicker() {
+      var fresh = deckPicker(card, refreshPicker);
+      if (pickerEl && pickerEl.parentNode) pickerEl.parentNode.replaceChild(fresh, pickerEl);
+      pickerEl = fresh;
+    }
     function showCard(i) {
       index = Math.max(0, Math.min(order.length - 1, i));
       card = idx.byId[order[index]];
       revealed = false;
       revealBtn = h('button', { class: 'btn primary block', onclick: showAnswer }, 'Tap to Reveal Answer');
       answerBox = buildAnswer(card);
+      pickerEl = deckPicker(card, refreshPicker);
       var el = h('article', { class: 'flash', onclick: function (ev) { if (!revealed && ev.target.tagName !== 'BUTTON') showAnswer(); } },
         h('div', { class: 'flash-meta' },
           h('span', { class: 'tag', text: card.category }),
           h('span', { class: 'muted tiny', text: (index + 1) + ' / ' + order.length })),
         h('h2', { class: 'question', text: card.question }),
         h('p', { class: 'ref', text: '📖 ' + card.reference }),
+        pickerEl,
         revealBtn,
         answerBox);
       cardSlot.textContent = '';
@@ -570,9 +625,11 @@
       append(results, h('p', { class: 'muted small', text: found.length + ' result' + (found.length === 1 ? '' : 's') }));
       found.slice(0, 200).forEach(function (c) {
         var d = idx.deckById[c.deck];
-        append(results, h('button', { class: 'card', onclick: function () { openCard(c); } },
-          h('div', { class: 'muted tiny', text: d.icon + ' ' + d.title + ' · ' + c.category }),
-          h('div', { class: 'cat-title', text: c.question })));
+        append(results, h('div', { class: 'result' },
+          h('button', { class: 'card', onclick: function () { openCard(c); } },
+            h('div', { class: 'muted tiny', text: d.icon + ' ' + d.title + ' · ' + c.category }),
+            h('div', { class: 'cat-title', text: c.question })),
+          deckPicker(c, run)));
       });
       try { history.replaceState(null, '', '#/search?q=' + encodeURIComponent(q) + (deckId ? '&deck=' + deckId : '')); } catch (e) { /* ignore */ }
     }
@@ -592,6 +649,27 @@
     Core.putSession(state, Core.studyKey(c.deck, 'all'), order, i, now());
     save();
     go('#/study/' + c.deck + '/all/' + i);
+  }
+
+  function viewMyDecks() {
+    var ids = Object.keys(state.custom);
+    var nameInput = h('input', { type: 'text', class: 'search', placeholder: 'New deck name', maxlength: '60', 'aria-label': 'New deck name' });
+    render([
+      header('🗂️ My Decks', 'Build your own decks from any card', '#/'),
+      h('main', { class: 'content' },
+        h('div', { class: 'row2' }, nameInput, h('button', { class: 'btn primary', onclick: function () {
+          var id = Core.createCustomDeck(state, nameInput.value);
+          save(); go('#/deck/' + id);
+        } }, 'Create')),
+        h('p', { class: 'muted small', text: 'Add cards from Search or from the bottom of any card (My decks).' }),
+        ids.length ? null : h('p', { class: 'muted center', text: 'No decks yet.' }),
+        ids.map(function (id) {
+          var d = state.custom[id];
+          return h('button', { class: 'card', onclick: function () { go('#/deck/' + id); } },
+            h('div', { class: 'cat-title', text: d.title }),
+            h('div', { class: 'muted small', text: d.cardIds.length + ' card' + (d.cardIds.length === 1 ? '' : 's') }));
+        }))
+    ]);
   }
 
   function viewProgress() {
@@ -755,6 +833,7 @@
         return viewStudy(parts[1], decodeURIComponent(parts[2] || 'all'), isNaN(i) ? undefined : i);
       }
       case 'search': return viewSearch(params.q, params.deck);
+      case 'mydecks': return viewMyDecks();
       case 'progress': return viewProgress();
       case 'resources': return viewResources();
       case 'settings': return viewSettings();
@@ -775,6 +854,8 @@
     .then(function (json) {
       data = json;
       idx = Core.indexData(data);
+      // First run only: give the user their Checkride deck from the starter cards
+      if (data.starter && Core.seedStarter(state, data.starter, 'Checkride')) save();
       window.addEventListener('hashchange', route);
       route();
     })

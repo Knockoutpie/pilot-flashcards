@@ -13,7 +13,9 @@
     return {
       reviewed: {}, marked: {}, accepted: false,
       settings: { textSize: 1, theme: 'dark', studyMode: 'quiz', rate: 1, voice: '', think: 3 },
-      sessions: {}   // studyKey -> { order: [ids], index: n, t: timestamp }
+      sessions: {},   // studyKey -> { order: [ids], index: n, t: timestamp }
+      custom: {},     // deckId -> { id, title, cardIds: [ids] } (the user's own decks)
+      seededStarter: false
     };
   }
 
@@ -42,6 +44,15 @@
           if (v && Array.isArray(v.order) && typeof v.index === 'number') state.sessions[k] = v;
         });
       }
+      if (saved.custom && typeof saved.custom === 'object') {
+        Object.keys(saved.custom).forEach(function (k) {
+          var v = saved.custom[k];
+          if (v && typeof v.title === 'string' && Array.isArray(v.cardIds) && isCustomId(k)) {
+            state.custom[k] = { id: k, title: v.title.slice(0, 60), cardIds: v.cardIds.filter(function (x) { return typeof x === 'string'; }) };
+          }
+        });
+      }
+      state.seededStarter = saved.seededStarter === true;
     } catch (e) { /* corrupt entry: start fresh */ }
     return state;
   }
@@ -69,6 +80,58 @@
       keys.slice(0, keys.length - MAX_SESSIONS).forEach(function (k) { delete state.sessions[k]; });
     }
     return state.sessions[key];
+  }
+
+  // ---------- the user's own decks ----------
+  // Ids start with "my-" so they never clash with the built-in deck ids in cards.json.
+  function isCustomId(id) { return typeof id === 'string' && id.indexOf('my-') === 0; }
+
+  function createCustomDeck(state, title) {
+    var id = 'my-' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
+    var name = String(title || '').trim().slice(0, 60) || 'My deck';
+    state.custom[id] = { id: id, title: name, cardIds: [] };
+    return id;
+  }
+
+  function deleteCustomDeck(state, deckId) { delete state.custom[deckId]; }
+
+  // Adds the card once; returns false if the deck or card is missing or it was already there
+  function addToCustomDeck(state, deckId, cardId) {
+    var deck = state.custom[deckId];
+    if (!deck || deck.cardIds.indexOf(cardId) !== -1) return false;
+    deck.cardIds.push(cardId);
+    return true;
+  }
+
+  function removeFromCustomDeck(state, deckId, cardId) {
+    var deck = state.custom[deckId];
+    if (!deck) return;
+    deck.cardIds = deck.cardIds.filter(function (x) { return x !== cardId; });
+  }
+
+  function clearCustomDeck(state, deckId) {
+    if (state.custom[deckId]) state.custom[deckId].cardIds = [];
+  }
+
+  // Creates the Checkride deck from the starter list, once. Clearing or deleting it later does not reseed.
+  function seedStarter(state, starterIds, title) {
+    if (state.seededStarter) return null;
+    state.seededStarter = true;
+    var id = createCustomDeck(state, title || 'Checkride');
+    state.custom[id].cardIds = (starterIds || []).slice();
+    return id;
+  }
+
+  // Cards in a custom deck, in the order they were added, skipping ids no longer in the data
+  function customDeckCards(state, idx, deckId) {
+    var deck = state.custom[deckId];
+    if (!deck) return [];
+    return deck.cardIds.map(function (id) { return idx.byId[id]; }).filter(Boolean);
+  }
+
+  // Which of the user's decks already hold this card
+  function decksHolding(state, cardId) {
+    return Object.keys(state.custom).filter(function (id) { return state.custom[id].cardIds.indexOf(cardId) !== -1; });
   }
 
   // ---------- data helpers ----------
@@ -136,7 +199,7 @@
   }
 
   function progressSummary(data, idx, state) {
-    var decks = data.decks.map(function (d) {
+    var decks = data.decks.filter(function (d) { return !d.hidden; }).map(function (d) {
       var cards = idx.byDeck[d.id] || [];
       var reviewed = countIn(cards, state.reviewed);
       return { id: d.id, title: d.title, icon: d.icon, total: cards.length, reviewed: reviewed, pct: percent(reviewed, cards.length) };
@@ -269,6 +332,10 @@
     STORAGE_KEY: STORAGE_KEY, TEXT_SIZES: TEXT_SIZES, RATES: RATES, THINK: THINK,
     loadState: loadState, saveState: saveState, indexData: indexData,
     studyKey: studyKey, getSession: getSession, putSession: putSession,
+    isCustomId: isCustomId, createCustomDeck: createCustomDeck, deleteCustomDeck: deleteCustomDeck,
+    addToCustomDeck: addToCustomDeck, removeFromCustomDeck: removeFromCustomDeck,
+    clearCustomDeck: clearCustomDeck, seedStarter: seedStarter, customDeckCards: customDeckCards,
+    decksHolding: decksHolding,
     categoriesFor: categoriesFor, countIn: countIn, percent: percent, shuffle: shuffle,
     cardsForMode: cardsForMode, search: search, progressSummary: progressSummary,
     formatAnswer: formatAnswer, numberSegments: numberSegments,

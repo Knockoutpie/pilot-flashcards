@@ -54,6 +54,13 @@
    "icon": "🛬",
    "title": "Tailwheel Endorsement",
    "subtitle": "Conventional gear operations"
+  },
+  {
+   "id": "starter-checkride",
+   "hidden": true,
+   "icon": "",
+   "title": "Checkride starter",
+   "subtitle": ""
   }
  ],
  "resources": [
@@ -5463,6 +5470,402 @@
    "reference": "14 CFR 61.199",
    "question": "How are flight instructor privileges reinstated (61.199)?",
    "answer": "File an application with the FAA and complete one of:\n(a)(1) 3 calendar months or less past the end of the recent experience period: an approved flight instructor refresher course (FIRC), or one of the (a)(2) options\n(a)(2) More than 3 calendar months past: a CFI practical test (61.183(h)) for a rating held, or for an additional rating\n(a)(3) Military instructor pilots/examiners: proof of a U.S. Armed Forces instructor/examiner proficiency check or qualification within the preceding 6 calendar months\n\n(b) An old flight instructor rating on a pilot certificate isn't valid; it requires the current knowledge and practical tests."
+  },
+  {
+   "id": "checkride-1",
+   "deck": "starter-checkride",
+   "category": "Learning & Attitudes",
+   "reference": "FAA-H-8083-2A (Risk Management Handbook) Ch. 2; FAA-H-8083-25 (PHAK) ADM chapter",
+   "question": "What are the five hazardous attitudes, and what is the antidote for each?",
+   "answer": "• Anti-authority: \"Don't tell me.\" Antidote: \"Follow the rules. They are usually right.\"\n• Impulsivity: \"Do it quickly.\" Antidote: \"Not so fast. Think first.\"\n• Invulnerability: \"It won't happen to me.\" Antidote: \"It could happen to me.\"\n• Macho: \"I can do it.\" Antidote: \"Taking chances is foolish.\"\n• Resignation: \"What's the use?\" Antidote: \"I'm not helpless. I can make a difference.\"",
+   "mnemonic": "AIIMR"
+  },
+  {
+   "id": "checkride-2",
+   "deck": "starter-checkride",
+   "category": "Learning & Attitudes",
+   "reference": "FAA-H-8083-2A (Risk Management Handbook) Ch. 2",
+   "question": "How do you use hazardous attitudes in a debrief?",
+   "answer": "• Name the attitude the pilot showed, then give its antidote\n• Hazardous attitudes are a cause of poor decisions, not a substitute for the decision itself\n• Use IMSAFE and personal minimums alongside them"
+  },
+  {
+   "id": "checkride-3",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3 (Airspace); 14 CFR 71",
+   "question": "Class A airspace: altitude, entry requirements, and equipment.",
+   "answer": "• From 18,000 ft MSL up to and including FL600\n• IFR only: an IFR clearance is required\n• Two-way radio communication and an ATC transponder with altitude reporting (Mode C) are required\n• ADS-B Out is required\n• Speed limit does not apply"
+  },
+  {
+   "id": "checkride-4",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3; 14 CFR 91.131, 91.215",
+   "question": "Class B airspace: shape, entry requirements, and equipment.",
+   "answer": "• Surface to 10,000 ft MSL around the busiest airports; shaped like an upside-down wedding cake, with altitudes and layers tailored to the area\n• ATC clearance is required to enter\n• Certification: at least a private pilot certificate; students, recreational, and sport pilots need an endorsement (14 CFR 61.95)\n• Mode C veil: a Mode C transponder is required within 30 NM of the primary airport, up to 10,000 ft MSL\n• ADS-B Out is required in and above Class B, up to 10,000 ft MSL\n• Some airports do not allow solo operations by students (AIM 3-2-3)\n• Minimum VFR: 3 SM visibility, clear of clouds"
+  },
+  {
+   "id": "checkride-5",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3; 14 CFR 91.130, 91.215",
+   "question": "Class C airspace: shape, entry requirements, and equipment.",
+   "answer": "• Surface to 4,000 ft AGL: a 5 NM core from the surface to 4,000 ft AGL, and a 10 NM shelf from 1,200 ft AGL to 4,000 ft AGL\n• Two-way radio communication is required before entry (ATC clearance is not)\n• Mode C transponder required\n• Minimum VFR: 3 SM visibility, 500 ft below, 1,000 ft above, 2,000 ft horizontal"
+  },
+  {
+   "id": "checkride-6",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3; 14 CFR 91.126, 91.155",
+   "question": "Class D airspace: shape, entry requirements, and equipment.",
+   "answer": "• Surface to 2,500 ft AGL, usually a 4 NM radius around a tower-controlled airport\n• Two-way radio communication is required before entry\n• Surface to 2,500 ft AGL, usually a 4 NM radius; configured to the needs of the area\n• The tower may be part-time; when it is closed the airspace becomes Class E\n• Minimum VFR: 3 SM visibility, 500 ft below, 1,000 ft above, 2,000 ft horizontal"
+  },
+  {
+   "id": "checkride-7",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3; 14 CFR 91.155; PHAK 15",
+   "question": "Class E airspace: where it is, requirements, and VFR minimums.",
+   "answer": "• Controlled airspace that is not A, B, C, or D\n• Vertical limits: unless designated lower, 14,500 ft to 17,999 ft MSL; from the surface or a designated altitude up to the overlying airspace\n• Federal airways: 1,200 ft AGL up to, but not including, 18,000 ft MSL (normally 8 NM wide)\n• VFR: no communication requirement, but traffic advisories can be requested; IFR needs ATC communication\n• Transponder (Mode C): at or above 10,000 ft MSL (excluding at and below 2,500 ft AGL); within 30 NM of a Class B primary airport below 10,000 ft MSL; within and above Class C up to 10,000 ft MSL; within 10 NM of a designated airport; in or across the ADIZ\n• ADS-B Out: at or above 10,000 ft MSL (excluding at and below 2,500 ft AGL); at or above 3,000 ft MSL over the Gulf of Mexico within 12 NM of the coast\n• Airspeed: 250 knots below 10,000 ft MSL; 200 knots below 2,500 ft AGL within 4 NM of a Class C or D airport; 200 knots underlying Class B or in a VFR corridor through Class B\n• Minimum VFR below 10,000 ft MSL: 3 SM visibility, 500 ft below, 1,000 ft above, 2,000 ft horizontal\n• Minimum VFR at or above 10,000 ft MSL: 5 SM visibility, 1,000 ft below, 1,000 ft above, 1 SM horizontal"
+  },
+  {
+   "id": "checkride-8",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3; 14 CFR 91.155",
+   "question": "Class G airspace: VFR minimums.",
+   "answer": "• Uncontrolled airspace\n• At or below 1,200 ft AGL, day: 1 SM visibility, clear of clouds\n• At or below 1,200 ft AGL, night: 1 SM visibility, clear of clouds\n• Above 1,200 ft AGL and below 10,000 ft MSL, day: 1 SM visibility, 500 ft below, 1,000 ft above, 2,000 ft horizontal\n• Above 1,200 ft AGL and below 10,000 ft MSL, night: 1 SM visibility, 500 ft below, 1,000 ft above, 2,000 ft horizontal",
+   "mnemonic": "ABCDEG"
+  },
+  {
+   "id": "checkride-9",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "AIM Ch. 3; 14 CFR 91.155",
+   "question": "Cloud clearance and visibility for VFR, by airspace (quick table).",
+   "answer": "• Class A: IFR only\n• Class B: 3 SM, clear of clouds\n• Class C: 3 SM, 500 below, 1,000 above, 2,000 horizontal\n• Class D: 3 SM, 500 below, 1,000 above, 2,000 horizontal\n• Class E below 10,000 ft MSL: 3 SM, 500 below, 1,000 above, 2,000 horizontal\n• Class E at or above 10,000 ft MSL: 5 SM, 1,000 below, 1,000 above, 1 SM horizontal\n• Class G at or below 1,200 ft AGL: 1 SM, clear of clouds (day and night)\n• Class G above 1,200 ft AGL, below 10,000 ft MSL: 1 SM, 500 below, 1,000 above, 2,000 horizontal"
+  },
+  {
+   "id": "checkride-10",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "14 CFR 91.117",
+   "question": "What are the aircraft speed limits under 14 CFR 91.117?",
+   "answer": "• (a) 250 knots (KIAS) below 10,000 ft MSL, unless otherwise authorized by the Administrator\n• (b) 200 knots (KIAS) at or below 2,500 ft above the surface within 4 NM of the primary airport of a Class C or D airspace, unless otherwise authorized or required by ATC; this does not apply in Class B (use (a) there)\n• (c) 200 knots (KIAS) in the airspace underlying a Class B airspace area designated for an airport, or in a VFR corridor through it\n• (d) If the minimum safe airspeed for an operation is higher than these limits, the aircraft may fly at that minimum speed",
+   "mnemonic": "250 / 200"
+  },
+  {
+   "id": "checkride-11",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "14 CFR 91.215; 91.225; 91.205; PHAK 15",
+   "question": "What equipment is required in each airspace?",
+   "answer": "• Class A: two-way radio, Mode C transponder, ADS-B Out\n• Class B: two-way radio, Mode C transponder (Mode C veil within 30 NM, up to 10,000 ft MSL), ADS-B Out in and above Class B up to 10,000 ft MSL, ATC clearance\n• Class C: two-way radio, Mode C transponder, ADS-B Out in and above Class C up to 10,000 ft MSL\n• Class D: two-way radio\n• Class E: transponder and ADS-B Out in the cases listed on the Class E card\n• Class G: no ATC requirement\n• Confirm exact requirements against 14 CFR 91.215 and 91.225"
+  },
+  {
+   "id": "checkride-12",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "14 CFR 91.157",
+   "question": "What is Special VFR (SVFR)?",
+   "answer": "• A VFR clearance from ATC that lets an aircraft enter or operate in Class B, C, D, or E surface-area airspace when it cannot meet normal VFR minimums\n• Requires an ATC clearance before entering the airspace\n• At least 1 SM flight visibility, and clear of clouds\n• Between sunrise and sunset only, unless the pilot meets the Part 61 instrument requirements and the aircraft is equipped under 91.205(d) (helicopters excepted)\n• Prohibited at certain airports (Part 91, Appendix D, Section 3)"
+  },
+  {
+   "id": "checkride-13",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "14 CFR 91.157; JO 7110.65 7-5-1, 7-5-7, 7-5-8",
+   "question": "What are the Special VFR weather minimums?",
+   "answer": "• Clear of clouds\n• In flight: at least 1 SM flight visibility (helicopters excepted)\n• Takeoff or landing (fixed-wing): at least 1 SM ground visibility; if ground visibility is not reported, at least 1 SM flight visibility\n• Part 91 does not prohibit helicopter SVFR below 1 SM; powered-lift is handled as a helicopter\n• For fixed-wing SVFR with ground visibility officially reported below 1 SM: a departure clearance is not issued; an arriving aircraft outside the surface area is told a clearance cannot be issued (unless an emergency exists)"
+  },
+  {
+   "id": "checkride-14",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "JO 7110.65 Ch. 7 Sec. 5 (7-5-1); 14 CFR 91.157",
+   "question": "When can ATC authorize SVFR, and who must request it?",
+   "answer": "• Only within the lateral limits of a Class B, C, D, or E surface area, below 10,000 ft MSL (not in Class E extensions)\n• Only when the pilot requests it\n• Based on the weather reported at the airport the surface area serves\n• Also when the primary airport reports VFR but the pilot advises that basic VFR cannot be maintained\n• Not where 14 CFR 91 Appendix D prohibits it"
+  },
+  {
+   "id": "checkride-15",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "JO 7110.65 Ch. 7 Sec. 5 (7-5-2); 14 CFR 91.157",
+   "question": "What is the priority rule for SVFR?",
+   "answer": "• SVFR may be approved only if arriving and departing IFR aircraft are not delayed\n• IFR traffic has priority, but the controller may let an SVFR flight already in progress finish if that is more efficient\n• If IFR traffic prevents an SVFR clearance, tell the pilot the expected delay in minutes; do not give an expected departure time"
+  },
+  {
+   "id": "checkride-16",
+   "deck": "starter-checkride",
+   "category": "Airspace",
+   "reference": "JO 7110.65 Ch. 7 Sec. 5 (7-5-1, 7-5-4, 7-5-6)",
+   "question": "What altitude, ceiling, and climb rules apply to SVFR?",
+   "answer": "• SVFR is not given a fixed altitude; it is cleared at or below an altitude at least 500 ft below conflicting IFR traffic, and not below the MSA\n• VFR beneath a broken or overcast ceiling inside a surface area, when the reported ceiling at the primary airport is under 1,000 ft, requires an SVFR clearance\n• A climb to VFR can be authorized on request when restricted visibility is the only limit"
+  },
+  {
+   "id": "checkride-17",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "AIM Ch. 3 (Special Use Airspace)",
+   "question": "What is a Military Operations Area (MOA)?",
+   "answer": "• Airspace where military training occurs; VFR is permitted\n• Check NOTAMs and the controlling agency before flying into an active MOA\n• Pilots may be asked to avoid the area or contact the using agency"
+  },
+  {
+   "id": "checkride-18",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "PHAK 15-3,4; AI.II.G.K3",
+   "question": "What does MC PRAWN stand for?",
+   "answer": "• M: Military Operations Area (MOA)\n• C: Controlled Firing Area (CFA)\n• P: Prohibited Area\n• R: Restricted Area\n• A: Alert Area\n• W: Warning Area\n• N: National Security Area",
+   "mnemonic": "MC PRAWN"
+  },
+  {
+   "id": "checkride-19",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "PHAK 15-3,4",
+   "question": "What is a Controlled Firing Area (CFA)?",
+   "answer": "• Hazardous activity that stops when an aircraft approaches\n• Not charted",
+   "mnemonic": "C"
+  },
+  {
+   "id": "checkride-20",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "PHAK 15-3,4",
+   "question": "What is a National Security Area (NSA)?",
+   "answer": "• Pilots are requested to voluntarily avoid flying in it for national security reasons",
+   "mnemonic": "N"
+  },
+  {
+   "id": "checkride-21",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "PHAK 15-3,4; AI.II.G.K3",
+   "question": "What do Restricted (R) areas, Prohibited (P) areas, Warning areas (W), and Alert areas (A) mean?",
+   "answer": "• Restricted (R): flight is subject to restrictions because of unseen hazards such as artillery or missiles\n• Prohibited (P): flight is not allowed, for national security or welfare reasons\n• Warning (W): extends from 3 NM outward over domestic or international waters; activity may be hazardous\n• Alert (A): warns pilots of high volumes of flight training or unusual aerial activity",
+   "mnemonic": "R P W A"
+  },
+  {
+   "id": "checkride-22",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "14 CFR 91.137–91.145; NOTAMs",
+   "question": "What is a Temporary Flight Restriction (TFR)?",
+   "answer": "• A NOTAM-published restriction on flight in a specific area for a limited time (for example, wildfire, VIP movement, or a stadium)\n• Check NOTAMs and TFRs before every flight\n• Violations can lead to aircraft intercept and enforcement"
+  },
+  {
+   "id": "checkride-23",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "14 CFR Part 93, Subpart V (SFRA)",
+   "question": "What is the Washington, D.C. Flight Restricted Zone (SFRA)?",
+   "answer": "• Special Flight Rules Area (SFRA) around Washington, D.C., under Part 93\n• Requires a flight plan, an operating transponder, and two-way radio with ATC before entry\n• Pilots must follow the published procedures and check current requirements before flying there",
+   "mnemonic": "SFRA"
+  },
+  {
+   "id": "checkride-24",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "14 CFR Part 93 (Special Air Traffic Rules, SATR)",
+   "question": "What are Special Air Traffic Rules (SATR)?",
+   "answer": "• Rules in 14 CFR Part 93 that apply to specific areas or operations, in addition to the normal rules\n• Examples include the Washington, D.C. SFRA and the Grand Canyon and other special areas\n• Check Part 93 and the chart supplement for the area you plan to enter",
+   "mnemonic": "SATR"
+  },
+  {
+   "id": "checkride-25",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "PHAK 15-4-7; AI.II.G.K3",
+   "question": "What are the other airspace types: MTR, parachute areas, published VFR routes, and TRSA?",
+   "answer": "• Military Training Route (MTR): routes used by military aircraft to practice tactical flying\n• Parachute jump areas: where skydiving occurs\n• Published VFR route: for transitioning around, under, or through complex airspace\n• Terminal Radar Service Area (TRSA): pilots can voluntarily receive radar services"
+  },
+  {
+   "id": "checkride-26",
+   "deck": "starter-checkride",
+   "category": "Special Use Airspace",
+   "reference": "AIM Ch. 7 (Wildlife and Wilderness Areas)",
+   "question": "What is the altitude recommendation over wilderness areas, national parks, and wildlife refuges?",
+   "answer": "• Flights below 2,000 ft AGL are not recommended over wilderness areas, national parks, and wildlife refuges\n• This is a voluntary recommendation, not a regulation, for most of these areas\n• Check the Chart Supplement and facility notes for any special requirements"
+  },
+  {
+   "id": "checkride-27",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4 (Runway Safety); FAA Order 7050.1",
+   "question": "What is a runway incursion?",
+   "answer": "• Any occurrence at an airport involving the incorrect presence of an aircraft, vehicle, or person on the protected area of a surface designated for the landing and takeoff of aircraft\n• About 1,500 per year in the U.S., an average of 4 to 5 per day (FAA FY2024 statistics)",
+   "mnemonic": "RWI"
+  },
+  {
+   "id": "checkride-28",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "FAA Order 7050.1 (Runway Safety Program)",
+   "question": "What are the three types of runway incursions?",
+   "answer": "• Pilot Deviation (PD): crossing a hold line or entering a runway without a clearance\n• Vehicle/Pedestrian Deviation (V/PD): a vehicle or person on the runway without authorization\n• Operational Incident (OI): ATC clears an aircraft or vehicle into conflict on the runway\n• Pilot deviations account for the largest share of incursions, and they are the most preventable",
+   "mnemonic": "PD V/PD OI"
+  },
+  {
+   "id": "checkride-29",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "FAA Order 7050.1 (Runway Safety Program)",
+   "question": "What are the runway incursion severity categories A–D?",
+   "answer": "• Category A: a collision was barely avoided\n• Category B: significant potential for collision\n• Category C: ample time and distance to avoid a collision\n• Category D: little or no chance of collision, but an incorrect presence occurred",
+   "mnemonic": "ABCD"
+  },
+  {
+   "id": "checkride-30",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4 (Runway Safety); FAA Chart Supplement",
+   "question": "What are the common causal factors of runway incursions?",
+   "answer": "• Failure to comply with ATC instructions\n• Lack of airport familiarity\n• SOP nonconformance\n• Situational awareness and distractions\n• Airport and taxiing challenges"
+  },
+  {
+   "id": "checkride-31",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4-3-2, 4-3-18; 14 CFR 91.113, 91.126, 91.129",
+   "question": "What is needed before taxiing and crossing at a controlled field?",
+   "answer": "• A clearance from ATC before entering the movement area while the tower is in operation, and before crossing any runway\n• Read back the runway assignment, any clearance to enter a specific runway, and any hold-short instruction\n• Taxi instructions name the runway or point, the route, and any hold-short or crossing clearance"
+  },
+  {
+   "id": "checkride-32",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4-3-2, 4-3-18; 14 CFR 91.113, 91.126, 91.129",
+   "question": "What is the procedure at an uncontrolled field before entering or crossing a runway?",
+   "answer": "• Self-announce on CTAF while taxiing and again before entering or crossing any runway\n• No clearance is given; the decision is yours\n• Stop at the hold line; check final and both directions\n• Cross promptly and perpendicular to the runway\n• Follow the planned route on the airport diagram, and apply right-of-way rules"
+  },
+  {
+   "id": "checkride-33",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4-3-18; AC 91-73B",
+   "question": "How do you plan and brief a taxi?",
+   "answer": "• Plan the route on the airport diagram; check for pre-designated or standard taxi routes\n• Brief the expected route, any abnormalities, critical locations, low-visibility procedures, and expectations of others\n• Write down the ATC taxi instructions and review the route given back to you"
+  },
+  {
+   "id": "checkride-34",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4; FAA Chart Supplement; AC 91-73B",
+   "question": "What are airport hot spots, and how do you handle them?",
+   "answer": "• A location on the movement area with a history or potential risk of collision or runway incursion\n• Charted as HS 1, HS 2, and so on, on the airport diagram, and listed in the Chart Supplement hot spot table\n• Find the hot spots on your route before you taxi, brief them by name, slow down and confirm position as you approach one\n• Request progressive taxi if the geometry is unclear",
+   "mnemonic": "HS"
+  },
+  {
+   "id": "checkride-35",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 4-3; AIM 2-3-5",
+   "question": "What do hold lines mean, and how do you cross them?",
+   "answer": "• Hold lines show where to stop before a runway when you have no clearance to enter\n• Approaching from the dashed side (exiting a runway): cross the dashed lines and stop fully beyond the solid lines\n• Approaching from the solid side (entering a runway): at a controlled airport, do not cross without ATC clearance; at an uncontrolled airport, make sure there is adequate separation from other aircraft\n• If there is any confusion, clarify with ATC; never assume"
+  },
+  {
+   "id": "checkride-36",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 2-1-10; AC 150/5340-30J",
+   "question": "What do taxiway lights tell you?",
+   "answer": "• Taxiway edge lights: blue\n• Taxiway centerline lights: steady green\n• Clearance bar lights: three steady yellow in-pavement lights, marking a holding position or an intersecting taxiway\n• Runway guard lights: flashing yellow at a taxiway/runway intersection\n• Stop bar lights: a row of red steady in-pavement lights across the taxiway, to confirm ATC clearance to enter an active runway in low visibility"
+  },
+  {
+   "id": "checkride-37",
+   "deck": "starter-checkride",
+   "category": "Runway Safety",
+   "reference": "AIM Ch. 2-1-3, 2-1-4; AC 150/5340-30J",
+   "question": "What do runway edge lights and runway-end lights show?",
+   "answer": "• Runway edge lights: white\n• Instrument runways: yellow lights on the last 2,000 ft or half the runway, whichever is shorter\n• Runway end: red toward the runway, green outward at the threshold\n• REIL: a pair of synchronized flashing lights on each side of the threshold, for rapid identification of the approach end\n• Runway edge intensity: HIRL, MIRL, LIRL"
+  },
+  {
+   "id": "checkride-38",
+   "deck": "starter-checkride",
+   "category": "Maneuvers",
+   "reference": "FAA-H-8083-9B (AIH) Ch. 4; FAA-S-ACS (Chandelle)",
+   "question": "What is a chandelle?",
+   "answer": "• A maneuver that changes heading 180° in a climbing turn\n• Starts from straight-and-level flight at a safe entry airspeed\n• The climb is at the greatest angle the airplane can maintain while turning, and the turn ends near minimum controllable airspeed with the wings level\n• Keep the bank steep through the first 90° and shallow the bank to level wings at 180°\n• Confirm the exact bank and airspeed targets in the current ACS and AFH",
+   "mnemonic": "180°"
+  },
+  {
+   "id": "checkride-39",
+   "deck": "starter-checkride",
+   "category": "Maneuvers",
+   "reference": "FAA-H-8083-9B (AIH) Ch. 4",
+   "question": "What are the common errors in a chandelle?",
+   "answer": "• Entering with too little airspeed, so the airplane stalls or nearly stalls at the top\n• Not keeping coordinated flight through the turn\n• Rolling out too early or too late, so the heading change is wrong\n• Letting the nose drop below the horizon before the rollout is complete"
+  },
+  {
+   "id": "checkride-40",
+   "deck": "starter-checkride",
+   "category": "Replacing Certificates",
+   "reference": "14 CFR 61.29(a)–(c)",
+   "question": "How do you request a replacement for a lost or destroyed airman certificate, medical certificate, or knowledge test report?",
+   "answer": "• Airman certificate or knowledge test report: a letter to the FAA Airmen Certification Branch, P.O. Box 25082, Oklahoma City, OK 73125, with a check or money order for the fee; or another approved method, such as an online request to Airmen Services, with an acceptable form of payment\\n• Medical certificate: a letter to the FAA Aerospace Medical Certification Division, P.O. Box 26200, Oklahoma City, OK 73125; or another approved method with an acceptable form of payment"
+  },
+  {
+   "id": "checkride-41",
+   "deck": "starter-checkride",
+   "category": "Replacing Certificates",
+   "reference": "14 CFR 61.29(d)",
+   "question": "What must the replacement request letter state?",
+   "answer": "• The person's name\\n• Permanent mailing address with ZIP code (or current residential address if the permanent address is a P.O. box)\\n• Date and place of birth\\n• Airman certificate: grade, number, date of issuance, and ratings\\n• Medical certificate: class, place and date of the exam, the Airman Medical Examiner's name, and the circumstances of the loss\\n• Knowledge test report: the date the test was taken"
+  },
+  {
+   "id": "checkride-42",
+   "deck": "starter-checkride",
+   "category": "Replacing Certificates",
+   "reference": "14 CFR 61.29(e)",
+   "question": "What is temporary authority after losing a certificate?",
+   "answer": "• A document from the FAA that conveys temporary authority to exercise the certificate's privileges\\n• It can be carried as the certificate for up to 60 days while the duplicate is pending, unless the person has been notified of a suspension or revocation\\n• The request for it must state the date a duplicate was previously requested"
   }
+ ],
+ "starter": [
+  "cfi-19",
+  "cfi-5",
+  "checkride-1",
+  "checkride-2",
+  "checkride-3",
+  "checkride-4",
+  "checkride-5",
+  "checkride-6",
+  "checkride-7",
+  "checkride-8",
+  "checkride-9",
+  "checkride-10",
+  "checkride-11",
+  "checkride-12",
+  "checkride-13",
+  "checkride-14",
+  "checkride-15",
+  "checkride-16",
+  "checkride-17",
+  "checkride-18",
+  "checkride-19",
+  "checkride-20",
+  "checkride-21",
+  "checkride-22",
+  "checkride-23",
+  "checkride-24",
+  "checkride-25",
+  "checkride-26",
+  "checkride-27",
+  "checkride-28",
+  "checkride-29",
+  "checkride-30",
+  "checkride-31",
+  "checkride-32",
+  "checkride-33",
+  "checkride-34",
+  "checkride-35",
+  "checkride-36",
+  "checkride-37",
+  "checkride-38",
+  "checkride-39",
+  "checkride-40",
+  "checkride-41",
+  "checkride-42"
  ]
 }
