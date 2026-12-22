@@ -14,6 +14,12 @@
    "subtitle": "Fly in the clouds"
   },
   {
+   "id": "instrument-deep",
+   "icon": "🧭",
+   "title": "Instrument · Deep Dive",
+   "subtitle": "Numbers, rules & procedures for the IFR oral"
+  },
+  {
    "id": "commercial",
    "icon": "💼",
    "title": "Commercial Pilot",
@@ -1421,9 +1427,9 @@
    "id": "instrument-6",
    "deck": "instrument",
    "category": "Instrument Currency",
-   "reference": "14 CFR 61.57(c)(2)",
-   "question": "14 CFR 61.57(c)(2) - Grace Period for Instrument Currency",
-   "answer": "A person who does not meet the instrument experience requirements within the prescribed time may not serve as pilot in command under IFR or in weather conditions less than the minimums prescribed for VFR until that person passes an instrument proficiency check."
+   "reference": "14 CFR 61.57(c), (d)",
+   "question": "14 CFR 61.57(c)-(d) - Regaining Instrument Currency",
+   "answer": "Currency is a 6-calendar-month look-back: 6 approaches, holding, and intercepting and tracking courses. If you fall out, you may not fly IFR as PIC, but for the next 6 calendar months you can still log the missing tasks with a safety pilot, an instructor, or in an approved device. Once a full 12 calendar months have passed since you were last current, only an instrument proficiency check (IPC) restores it."
   },
   {
    "id": "instrument-7",
@@ -1683,7 +1689,7 @@
    "category": "Transponder Requirements",
    "reference": "14 CFR 91.215",
    "question": "14 CFR 91.215 - ATC Transponder and Altitude Reporting Equipment",
-   "answer": "All airspace: All aircraft. For operations not conducted under part 121 or 135, ATC transponder equipment must meet the performance and environmental requirements of TSO-C74b or TSO-C74c."
+   "answer": "A Mode C transponder (with altitude reporting) is required in:\n\n• Class A, B and C airspace\n• Within 30 NM of a Class B primary airport, surface to 10,000 MSL (the veil)\n• Above a Class C area, up to 10,000 MSL, within its lateral limits\n• Class E at or above 10,000 MSL, except at or below 2,500 AGL\n• Class E over the Gulf of Mexico at and above 3,000 MSL within 12 NM of the coast\n\nIf one is installed, it must be on (with Mode C if installed) in all controlled airspace - 91.215(c). ADS-B Out is required in the same airspace (91.225)."
   },
   {
    "id": "instrument-39",
@@ -1947,7 +1953,7 @@
    "category": "Weather Products",
    "reference": "AIM 7-1-6",
    "question": "AIM 7-1-6 - Convective SIGMET",
-   "answer": "Convective SIGMETs are issued for convective hazards including: tornadoes, lines of thunderstorms, embedded thunderstorms, areas of thunderstorms greater than or equal to VIP level 4 (heavy precipitation) affecting 40 percent or more of an area at least 3,000 square miles, and hail greater than or equal to 3/4 inch in diameter and/or wind gusts to 50 knots or greater. Convective SIGMETs are valid for 2 hours."
+   "answer": "Convective SIGMETs cover convective hazards: tornadoes, lines of thunderstorms, embedded thunderstorms, thunderstorms with heavy or greater precipitation affecting 40% or more of an area of at least 3,000 sq mi, and hail of 3/4 inch or more and/or wind gusts of 50 kt or more. They have been valid for 2 hours; the NWS announced a change to 1 hour after issue from about Dec 1, 2026 (SCN 26-85) - check the current AIM."
   },
   {
    "id": "instrument-72",
@@ -1977,8 +1983,8 @@
    "id": "instrument-75",
    "deck": "instrument",
    "category": "Visual/Contact Approaches",
-   "reference": "AIM 5-4-24",
-   "question": "AIM 5-4-24 - Visual Approach",
+   "reference": "AIM 5-4-23",
+   "question": "AIM 5-4-23 - Visual Approach",
    "answer": "A visual approach is an IFR approach conducted under IFR in visual conditions where part or all of an instrument approach procedure is not completed, and the approach is made visually to the airport. The pilot must have either the airport or the preceding aircraft in sight. At least 1,000 foot ceiling and 3 statute miles flight visibility is required."
   },
   {
@@ -2135,7 +2141,7 @@
    "category": "Holding Patterns",
    "reference": "AIM 5-3-8",
    "question": "AIM 5-3-8 - Standard Holding Pattern Entry Procedures",
-   "answer": "Three standard entry procedures based on heading to the holding fix:\n\n1. DIRECT ENTRY (70° sector): Upon reaching the fix, turn to follow the holding pattern.\n\n2. TEARDROP ENTRY (120° sector): Upon reaching the fix, turn to a heading for a 30° teardrop entry within the pattern for a period of one minute, then turn in the direction of the holding pattern to intercept the inbound course.\n\n3. PARALLEL ENTRY (110° sector): Upon reaching the fix, turn to a heading to parallel the holding course outbound for one minute, turn in the direction of the holding pattern through more than 180° to return to the holding fix or intercept the holding course inbound."
+   "answer": "Three standard entries, chosen by your heading to the holding fix (the 70° line through the fix splits them):\n\n1. DIRECT ENTRY (180° sector): at the fix, turn to follow the holding pattern.\n\n2. TEARDROP ENTRY (70° sector): at the fix, turn to a heading 30° off the outbound course on the holding side for one minute, then turn in the direction of the hold to intercept the inbound course.\n\n3. PARALLEL ENTRY (110° sector): at the fix, turn to parallel the holding course outbound on the non-holding side for one minute, then turn more than 180° toward the holding side to return to the fix or intercept the inbound course."
   },
   {
    "id": "instrument-94",
@@ -2286,7 +2292,7 @@
    "deck": "instrument",
    "category": "Weather Products",
    "reference": "AIM 7-1-6",
-   "question": "AIM 7-1-3 - SIGMET (WS)",
+   "question": "AIM 7-1-6 - SIGMET (WS)",
    "answer": "A SIGMET advises of non-convective weather that is potentially hazardous to ALL aircraft.\n\nSIGMETs are issued for:\n• Severe icing not associated with thunderstorms\n• Severe or extreme turbulence not associated with thunderstorms\n• Dust storms, sandstorms, or volcanic ash lowering visibility below 3 miles\n\nSIGMETs are valid for 4 hours (6 hours for volcanic ash and tropical cyclones)."
   },
   {
@@ -2295,23 +2301,23 @@
    "category": "Weather Products",
    "reference": "AIM 7-1-6",
    "question": "AIM 7-1-6 - Convective SIGMET (WST)",
-   "answer": "Convective SIGMETs are issued for the following conditions:\n\n• Severe thunderstorm (surface winds ≥50 knots or hail ≥3/4 inch diameter)\n• Tornadoes\n• Embedded thunderstorms\n• Lines of thunderstorms\n• Thunderstorms producing precipitation with VIP levels ≥4 affecting 40% or more of an area at least 3,000 square miles\n\nConvective SIGMETs are issued hourly and are valid for 2 hours. They imply severe or greater turbulence, severe icing, and low-level wind shear."
+   "answer": "Convective SIGMETs are issued for:\n\n• Severe thunderstorms (surface winds ≥50 kt or hail ≥3/4 inch)\n• Tornadoes\n• Embedded thunderstorms\n• Lines of thunderstorms\n• Thunderstorms with heavy or greater precipitation affecting 40% or more of an area of at least 3,000 sq mi\n\nIssued hourly (at H+55) for the CONUS. Valid time has been 2 hours, changing to 1 hour after issue from about Dec 1, 2026 (NWS SCN 26-85). A Convective SIGMET implies severe or greater turbulence, severe icing and low-level wind shear."
   },
   {
    "id": "instrument-114",
    "deck": "instrument",
    "category": "Weather Products",
-   "reference": "AIM 7-1-5",
-   "question": "AIM 7-1-5 - AIRMET (WA)",
-   "answer": "AIRMETs advise of weather that may be hazardous to single-engine, light aircraft and VFR pilots.\n\nThree types of AIRMETs:\n\n• AIRMET Sierra: IFR conditions and/or extensive mountain obscurations\n• AIRMET Tango: Moderate turbulence, sustained surface winds of 30 knots or greater, and/or non-convective low-level wind shear\n• AIRMET Zulu: Moderate icing and provides freezing level heights\n\nAIRMETs are valid for 6 hours."
+   "reference": "AIM 7-1-6",
+   "question": "AIM 7-1-6 - AIRMET (G-AIRMET)",
+   "answer": "AIRMETs warn of weather that may be hazardous to light aircraft and VFR pilots.\n\nOver the CONUS they are graphical only (G-AIRMET): the text AIRMET ended Jan 27, 2025. A new set is issued every 6 hours, as snapshots out to 12 hours. Text AIRMETs remain for Alaska and Hawaii.\n\n• Sierra: IFR conditions and/or extensive mountain obscuration\n• Tango: moderate turbulence, sustained surface winds of 30 kt or more, non-convective low-level wind shear\n• Zulu: moderate icing and freezing levels"
   },
   {
    "id": "instrument-115",
    "deck": "instrument",
    "category": "Weather Products",
-   "reference": "AIM 7-1-20",
-   "question": "AIM 7-1-4 - PIREPs (UA/UUA)",
-   "answer": "Pilot Weather Reports (PIREPs) provide observations of actual flight conditions.\n\nPIREP types:\n• Routine (UA): General conditions\n• Urgent (UUA): Hazardous conditions\n\nRequired elements:\n• Location\n• Time\n• Flight level\n• Aircraft type\n\nOptional elements:\n• Sky cover\n• Weather and visibility\n• Temperature\n• Wind\n• Turbulence\n• Icing\n• Remarks\n\nPilots are encouraged to report actual weather conditions, especially when encountering sky cover, turbulence, icing, wind shear, or volcanic ash."
+   "reference": "AIM 7-1-18",
+   "question": "AIM 7-1-18 - PIREPs (UA/UUA)",
+   "answer": "Pilot Weather Reports (PIREPs) give actual flight conditions.\n\nTypes:\n• Routine (UA)\n• Urgent (UUA): hazardous conditions\n\nRequired: location (/OV), time (/TM), altitude (/FL), aircraft type (/TP), and at least one weather element.\n\nWeather elements: sky cover, weather and visibility, temperature, wind, turbulence, icing, remarks.\n\nReport especially turbulence, icing, wind shear, volcanic ash and unforecast conditions."
   },
   {
    "id": "instrument-116",
@@ -2399,7 +2405,7 @@
    "category": "Aeromedical Factors",
    "reference": "AIM 8-1-2",
    "question": "AIM 8-1-2 - Scuba Diving and Flying",
-   "answer": "Flying after scuba diving requires a surface interval to allow nitrogen absorbed during diving to be eliminated.\n\nRecommended waiting times before flight:\n\n• Nondecompression Stop Diving (no controlled ascent required):\n  - Wait at least 12 hours before flight up to 8,000 feet cabin altitude\n\n• Decompression Stop Diving (controlled ascent required) or flights above 8,000 feet:\n  - Wait at least 24 hours\n\nFlying too soon after diving may result in decompression sickness."
+   "answer": "Flying after scuba diving needs a surface interval so the nitrogen absorbed while diving can leave the body.\n\nRecommended waits before flight (AIM 8-1-2; the limits are flight altitudes, so they protect you if the cabin loses pressure):\n\n• Dive without a controlled ascent: at least 12 hours before flight up to 8,000 ft\n• Dive with a controlled (decompression-stop) ascent, or any flight above 8,000 ft: at least 24 hours\n\nFlying too soon risks decompression sickness."
   },
   {
    "id": "instrument-127",
@@ -2429,9 +2435,9 @@
    "id": "instrument-130",
    "deck": "instrument",
    "category": "Thunderstorms",
-   "reference": "AIM 7-1-26",
-   "question": "AIM 7-1-26 - Microbursts",
-   "answer": "A microburst is a small-scale intense downdraft which, upon reaching the surface, spreads outward in all directions from the downdraft center.\n\nCharacteristics:\n• Size: Less than 2.5 miles in diameter\n• Duration: Peak intensity lasts 2-4 minutes (max 15 minutes)\n• Downdraft speeds: May exceed 6,000 feet per minute\n• Horizontal winds: May exceed 45 knots, with differential of 90 knots\n\nHazard sequence for landing aircraft:\n• Initial headwind (increased performance)\n• Strong downdraft (rapid altitude loss)\n• Tailwind (decreased performance)\n\nRecovery: Maximum thrust, maintain or increase pitch attitude. Do not retract flaps or gear."
+   "reference": "AIM 7-1-24",
+   "question": "AIM 7-1-24 - Microbursts",
+   "answer": "A microburst is a small, intense downdraft that spreads out in all directions when it reaches the surface.\n\n• Size: the downdraft is typically under 1 mile wide; its surface outflow can spread to about 2.5 miles\n• Duration: peak winds last about 2-4 minutes; the event rarely lasts more than 15 minutes\n• Downdrafts can exceed 6,000 fpm; outflow winds can exceed 45 kt, a 90 kt shear across the microburst\n\nOn approach: headwind (performance increases), then a strong downdraft, then tailwind (performance drops).\n\nRecovery: maximum power, pitch as needed to stop the descent; don't change configuration."
   },
   {
    "id": "instrument-131",
@@ -2477,7 +2483,7 @@
    "category": "Approach Lighting",
    "reference": "AIM 2-1-1",
    "question": "AIM 2-1-1 - Approach Light Systems",
-   "answer": "Major approach light systems:\n\nALSF-1/ALSF-2:\n• High intensity, 2,400-3,000 feet long\n• Used for precision approaches (Category I and II)\n• Includes sequenced flashing lights ('the rabbit')\n\nMALSR/MALSF:\n• Medium intensity, 2,400 feet long\n• MALSR has Runway Alignment Indicator Lights (RAIL)\n• MALSF has sequenced flashers\n\nODALS:\n• Omnidirectional, 1,500 feet long\n• Flashing lights visible from all directions\n\nREIL:\n• Runway End Identifier Lights\n• Synchronized flashing lights at runway threshold"
+   "answer": "Major approach light systems:\n\nALSF-1/ALSF-2:\n• High intensity, 2,400-3,000 ft long\n• Precision approaches (CAT I and II)\n• Sequenced flashing lights ('the rabbit')\n\nMALSR:\n• Medium intensity, 2,400 ft long, with Runway Alignment Indicator Lights (RAIL)\n\nMALS / MALSF:\n• Medium intensity, 1,400 ft long; MALSF adds sequenced flashers\n\nODALS:\n• Omnidirectional flashing lights, 1,500 ft long\n\nREIL:\n• Runway End Identifier Lights - synchronized flashers at the threshold"
   },
   {
    "id": "instrument-136",
@@ -2499,8 +2505,8 @@
    "id": "instrument-138",
    "deck": "instrument",
    "category": "ATC Clearances",
-   "reference": "AIM 5-2-6",
-   "question": "AIM 5-2-6 - Clearance Void Time",
+   "reference": "AIM 5-2-7",
+   "question": "AIM 5-2-7 - Clearance Void Time",
    "answer": "A clearance void time is the time after which the IFR clearance is void and aircraft cannot depart IFR.\n\nRequirements:\n• Used primarily at non-towered airports\n• Pilot must depart BEFORE the void time\n• If unable to depart by void time, pilot must advise ATC\n\nIf not airborne by void time:\n• The pilot must advise ATC as soon as possible but no later than 30 minutes after void time\n• Failure to notify ATC may result in search and rescue being initiated"
   },
   {
@@ -2515,17 +2521,17 @@
    "id": "instrument-140",
    "deck": "instrument",
    "category": "Required Reports",
-   "reference": "14 CFR 91.183, 91.187",
-   "question": "14 CFR 91.183 - IFR Required Reports",
+   "reference": "AIM 5-3-3; 14 CFR 91.183, 91.187",
+   "question": "AIM 5-3-3 - IFR Required Reports",
    "answer": "The pilot in command shall report immediately to ATC:\n\n• Leaving any assigned altitude or flight level\n• Altitude or flight level changes when operating on a VFR-on-top clearance\n• Inability to climb or descend at a rate of at least 500 feet per minute\n• Change in True Airspeed of 5% or 10 knots (whichever is greater) from filed flight plan\n• Time and altitude upon reaching a holding fix or clearance limit\n• Leaving any assigned holding fix or point\n• Unforecast weather conditions encountered\n• Any other information relating to the safety of flight"
   },
   {
    "id": "instrument-141",
    "deck": "instrument",
    "category": "Required Reports",
-   "reference": "AIM 5-3-3",
+   "reference": "AIM 5-3-2; 14 CFR 91.183",
    "question": "AIM 5-3-3 - Non-Radar Position Reports",
-   "answer": "When operating in a non-radar environment, position reports are required over:\n\n• Compulsory reporting points (solid triangles on charts)\n• All IFR intersections and fixes used in the flight plan\n\nPosition report elements:\n• Aircraft identification\n• Position (fix name)\n• Time over the fix\n• Altitude or flight level\n• Type of flight plan (not required with approach control or ARTCC)\n• ETA and name of next reporting point\n• Name only of succeeding reporting point\n• Remarks (pertinent information)"
+   "answer": "Without radar contact, position reports are required over:\n\n• Compulsory reporting points (solid triangles on charts)\n• On a direct route, each fix used to define the route\n\nPosition report elements:\n• Aircraft identification\n• Position (fix name)\n• Time over the fix\n• Altitude or flight level\n• Type of flight plan (not required with approach control or ARTCC)\n• ETA and name of next reporting point\n• Name only of succeeding reporting point\n• Remarks"
   },
   {
    "id": "instrument-142",
@@ -4423,6 +4429,1268 @@
    "reference": "FAA-H-8083-3",
    "question": "FAA-H-8083-3 - Critical Transition Skills",
    "answer": "Critical skills for transitioning to tailwheel aircraft: Rudder control - proper techniques are essential; use vigorous inputs when needed; remove inputs promptly; do not fear using full rudder - the problem is holding too long, not using too much. Speed management - slow taxi speeds prevent serious problems; slow turns are essential; allow time for corrections. Anticipation - understand the inherent instability; counter swerves early; anticipate weathervaning; plan for gyroscopic precession. Alignment - critical during landing; touchdown must be aligned with direction of movement; no tolerance for crab or drift. With proper rudder control technique, pilots transition successfully to tailwheel aircraft."
+  },
+  {
+   "id": "ifr-1",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.3(e); 61.133(a) · IFR Quick-Review p. 3",
+   "question": "Besides flying IFR as PIC, name situations that require an instrument rating.",
+   "answer": "(1) PIC in weather below VFR minimums; (2) a commercial pilot carrying passengers for hire at night or on cross-countries over 50 NM; (3) any flight in Class A; (4) Special VFR between sunset and sunrise.",
+   "glance": [
+    "Below VFR mins as PIC",
+    "Commercial pax for hire: night or XC > 50 NM",
+    "Class A",
+    "Night SVFR"
+   ]
+  },
+  {
+   "id": "ifr-2",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.65(d)(2)(iii) · IFR Quick-Review p. 3",
+   "question": "How much recent instrument training must an applicant have shortly before the instrument-airplane practical test?",
+   "answer": "3 hours of instrument flight training from an authorized instructor, in an airplane, within the 2 calendar months before the test."
+  },
+  {
+   "id": "ifr-3",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.57(c), (d) · IFR Quick-Review p. 4",
+   "question": "Your 6-month look-back no longer shows the required approaches and holding. How can you become IFR current again?",
+   "answer": "For the 6 calendar months after the month you were last current, log the missing tasks in actual IMC (with an instructor as PIC), in simulated IMC with a safety pilot, or in an approved device. After that window closes, only an IPC restores currency."
+  },
+  {
+   "id": "ifr-4",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.57(c); FAA Chief Counsel (Wynne, 2008) · IFR Quick-Review p. 4",
+   "question": "Can the 6-month instrument currency tasks be done in a training device, and is an instructor required?",
+   "answer": "Yes. They may be logged in an FFS, FTD or ATD representing the aircraft category, and no instructor needs to be present. An IPC or passing the instrument practical test also resets the currency clock."
+  },
+  {
+   "id": "ifr-5",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.57(d); FAA-S-ACS-8C App. 1 · IFR Quick-Review p. 5",
+   "question": "Who may give an instrument proficiency check, and in what kinds of devices may it be done?",
+   "answer": "An examiner, a CFII, a company or Armed Forces check pilot, or another person approved by the FAA. It may be done in an aircraft, an FFS or FTD, or an AATD for the tasks its LOA authorizes. A BATD cannot be used."
+  },
+  {
+   "id": "ifr-6",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "FAA-S-ACS-8C Appendix 1 (IPC table) · IFR Quick-Review p. 5",
+   "question": "Which IPC tasks cannot be done in an FTD or AATD?",
+   "answer": "Those requiring an aircraft or a Level B-D FFS: (1) the circling approach and landing; (2) multiengine engine-out flight, approach and landing. The preflight areas (I and II) aren't required on an IPC."
+  },
+  {
+   "id": "ifr-7",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.51(g); FAA InFO 15012 · IFR Quick-Review p. 5",
+   "question": "What conditions must be met to log an instrument approach for currency?",
+   "answer": "(1) Flown solely by reference to instruments in actual or simulated IMC (or in an approved device); (2) established on each required segment (initial, intermediate, final) down to MDA/DA, unless vectored to final; (3) in simulated IMC, remain in those conditions to MDA/DA. Breaking out on final in actual IMC still counts.",
+   "glance": [
+    "Sole reference to instruments",
+    "Established on each segment to MDA/DA",
+    "Vectors to final OK",
+    "Break out on final: still loggable"
+   ]
+  },
+  {
+   "id": "ifr-8",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.3(c); 91.109(c) · IFR Quick-Review p. 5",
+   "question": "Does a safety pilot need a medical certificate?",
+   "answer": "Yes. The safety pilot is a required crewmember, so they need a valid medical certificate (or BasicMed), plus at least a private certificate with the appropriate category and class."
+  },
+  {
+   "id": "ifr-9",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.56(d), (e), (f) · IFR Quick-Review p. 4",
+   "question": "What can substitute for a flight review?",
+   "answer": "(1) A proficiency check or practical test by an examiner, check airman or the Armed Forces for a certificate, rating or operating privilege; (2) a CFI practical test or CFI renewal/reinstatement test; (3) a phase of the FAA WINGS program. An IPC given by an instructor doesn't count."
+  },
+  {
+   "id": "ifr-10",
+   "deck": "instrument-deep",
+   "category": "Pilot Qualifications & Currency",
+   "reference": "14 CFR 61.113(i); 61.23(c)(3); Part 68 · IFR Quick-Review p. 8",
+   "question": "Under BasicMed, what are the aircraft and operating limits?",
+   "answer": "Aircraft authorized for no more than 7 occupants and 12,500 lb max takeoff weight; no more than 6 passengers; at or below 18,000 MSL and 250 KIAS; not for compensation or hire. VFR and IFR both allowed."
+  },
+  {
+   "id": "ifr-11",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "FAA-H-8083-2 (Risk Management Handbook); PHAK ch. 2 · IFR Quick-Review p. 5",
+   "question": "What are the three steps of the 3P risk model, and which checklist goes with each?",
+   "answer": "(1) Perceive hazards: PAVE; (2) Process the risk: CARE; (3) Perform the best action: TEAM. Repeat the loop throughout the flight.",
+   "glance": [
+    "Perceive: PAVE",
+    "Process: CARE",
+    "Perform: TEAM"
+   ]
+  },
+  {
+   "id": "ifr-12",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "PHAK ch. 2 · IFR Quick-Review p. 6",
+   "question": "Name the five hazardous attitudes and their antidotes.",
+   "answer": "(1) Anti-authority: follow the rules, they're usually right; (2) Impulsivity: not so fast, think first; (3) Invulnerability: it could happen to me; (4) Macho: taking chances is foolish; (5) Resignation: I'm not helpless, I can make a difference."
+  },
+  {
+   "id": "ifr-13",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "AIM 8-1-2 · IFR Quick-Review p. 6",
+   "question": "Above what altitudes does the AIM recommend supplemental oxygen, even though not required by rule?",
+   "answer": "Above 10,000 ft cabin altitude by day and above 5,000 ft at night. Night vision begins to degrade at about 5,000 ft."
+  },
+  {
+   "id": "ifr-14",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "AC 61-107B · IFR Quick-Review p. 6",
+   "question": "Give the approximate time of useful consciousness at 18,000, 25,000 and 35,000 ft.",
+   "answer": "About 20-30 minutes at 18,000 ft; 3-5 minutes at 25,000 ft; 30-60 seconds at 35,000 ft (22,000: ~10 min; 30,000: 1-2 min). A rapid decompression can roughly halve these."
+  },
+  {
+   "id": "ifr-15",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "AIM 8-1-4; PHAK ch. 17 · IFR Quick-Review p. 6",
+   "question": "You develop a headache and drowsiness with the cabin heat on. What do you suspect and do?",
+   "answer": "Carbon monoxide poisoning (often a cracked exhaust/heater muff). Shut off the heater, open fresh-air vents and windows, use oxygen if available, land and seek medical care if symptoms are severe or persist."
+  },
+  {
+   "id": "ifr-16",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "14 CFR 91.211(b)(2) · IFR Quick-Review p. 7",
+   "question": "In a pressurized airplane above FL350, what are the oxygen mask rules for pilots?",
+   "answer": "One pilot at the controls must wear and use a mask, unless two pilots are at the controls with quick-donning masks at or below FL410. If one pilot leaves the controls above FL350, the remaining pilot must wear and use a mask."
+  },
+  {
+   "id": "ifr-17",
+   "deck": "instrument-deep",
+   "category": "ADM & Aeromedical",
+   "reference": "PHAK ch. 17 · IFR Quick-Review p. 8",
+   "question": "How do narrow and wide runways fool you on approach?",
+   "answer": "Narrow runway: you appear too high and tend to fly a low approach. Wide runway: you appear too low and tend to level off high or land hard/long."
+  },
+  {
+   "id": "ifr-18",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "14 CFR 91.203; 91.9; 47.40 · IFR Quick-Review p. 10",
+   "question": "What does ARROW stand for?",
+   "answer": "Airworthiness certificate; Registration certificate (expires 7 years after issue); Radio station license (for flights outside the U.S.); Operating limitations (AFM/POH, placards, markings); Weight and balance data."
+  },
+  {
+   "id": "ifr-19",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "14 CFR 91.171; 91.409; 91.411; 91.413; 91.207 · IFR Quick-Review p. 10",
+   "question": "What does AVIATES stand for, with intervals?",
+   "answer": "ADs (as each requires); VOR check (30 days, IFR); Inspections (annual; 100-hour if for hire); Altimeter/static/encoder (24 cal. months, IFR in controlled airspace); Transponder (24 cal. months); ELT (12 cal. months); STC-required inspections.",
+   "glance": [
+    "A: ADs",
+    "V: VOR 30 days",
+    "I: annual/100-hr",
+    "A: altimeter/static 24 cal mo",
+    "T: transponder 24 cal mo",
+    "E: ELT 12 cal mo",
+    "S: STC"
+   ]
+  },
+  {
+   "id": "ifr-20",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "14 CFR 91.409(b) · IFR Quick-Review p. 10",
+   "question": "When is a 100-hour inspection required, and when can it be overflown?",
+   "answer": "When the aircraft carries any person (other than crew) for hire, or is provided by the instructor/school for flight instruction for hire. It may be exceeded by up to 10 hours only to reach a place where the inspection can be done; the excess counts toward the next 100."
+  },
+  {
+   "id": "ifr-21",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "14 CFR 91.411; 91.217; Part 43 App. E · IFR Quick-Review p. 10",
+   "question": "Besides every 24 calendar months, when must the static system be retested, and what altitude limit applies afterward?",
+   "answer": "After the static system is opened (except drains and alternate static valve) or encoder/transponder work that could affect reported altitude. You may not fly IFR in controlled airspace above the highest altitude to which the altimeters and encoder were tested."
+  },
+  {
+   "id": "ifr-22",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "14 CFR 91.207(e), (f) · IFR Quick-Review p. 11",
+   "question": "When may an airplane be flown without an ELT?",
+   "answer": "(1) Training flights within 50 NM of the departure airport; (2) ferrying to a place for ELT installation/repair (required crew only); (3) aircraft equipped for one person; (4) up to 90 days after removal for inspection or repair, with a placard and record entry."
+  },
+  {
+   "id": "ifr-23",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "AIM 1-1-17; 5-1-1 · IFR Quick-Review p. 11",
+   "question": "How often are the d-TPP, IFR en route charts and GPS databases updated?",
+   "answer": "Terminal procedures and GPS navigation databases every 28 days (AIRAC); en route charts every 56 days."
+  },
+  {
+   "id": "ifr-24",
+   "deck": "instrument-deep",
+   "category": "Aircraft Documents & Inspections",
+   "reference": "AIM 1-1-17 · IFR Quick-Review p. 11",
+   "question": "Your GPS database has expired. What may you still use it for under IFR?",
+   "answer": "En route and terminal: only after verifying the data against current charts. Approaches: only if you confirm the procedure hasn't been amended since the database expired (and the AFM supplement allows it)."
+  },
+  {
+   "id": "ifr-25",
+   "deck": "instrument-deep",
+   "category": "Required Equipment",
+   "reference": "14 CFR 91.205(b) · IFR Quick-Review p. 11",
+   "question": "What does A TOMATO FLAMES stand for?",
+   "answer": "Altimeter; Tachometer; Oil temperature (air-cooled); Manifold pressure (altitude engine); Airspeed; Temperature (liquid-cooled); Oil pressure; Fuel gauges; Landing gear position (retractable); Anticollision lights (after Mar 11, 1996); Magnetic direction indicator; ELT; Safety belts."
+  },
+  {
+   "id": "ifr-26",
+   "deck": "instrument-deep",
+   "category": "Required Equipment",
+   "reference": "14 CFR 91.205(c) · IFR Quick-Review p. 11",
+   "question": "What does FLAPS add for VFR night?",
+   "answer": "Fuses (one spare set or 3 of each kind, accessible); Landing light if for hire; Anticollision lights; Position lights; Source of electrical power adequate for all installed equipment."
+  },
+  {
+   "id": "ifr-27",
+   "deck": "instrument-deep",
+   "category": "Required Equipment",
+   "reference": "14 CFR 91.205(d)(3) · IFR Quick-Review p. 12",
+   "question": "When is a rate-of-turn indicator not required for IFR?",
+   "answer": "When the airplane has a third attitude instrument usable through 360 degrees of pitch and roll, installed per 121.305(j)."
+  },
+  {
+   "id": "ifr-28",
+   "deck": "instrument-deep",
+   "category": "Required Equipment",
+   "reference": "14 CFR 91.205(e) · IFR Quick-Review p. 12",
+   "question": "What additional nav equipment is required at and above FL240?",
+   "answer": "If VOR navigation equipment is required for the route, the aircraft must also have DME or a suitable RNAV system."
+  },
+  {
+   "id": "ifr-29",
+   "deck": "instrument-deep",
+   "category": "Required Equipment",
+   "reference": "IFH ch. 5; AIM 7-2-3 · IFR Quick-Review p. 12",
+   "question": "During the instrument taxi check, what should the attitude indicator and altimeter show?",
+   "answer": "Attitude indicator: correct attitude within 5 minutes of engine start, level in straight taxi, and no more than 5 degrees of bank in taxi turns. Altimeter: set to current setting; an error of 75 ft or more from field elevation makes it questionable for IFR."
+  },
+  {
+   "id": "ifr-30",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "14 CFR 91.121(b) · IFR Quick-Review p. 13",
+   "question": "With an altimeter setting of 29.50 inHg, what is the lowest usable flight level?",
+   "answer": "FL185 (for settings 29.91-29.42). Below 29.92, each 0.50 inHg lower raises the lowest usable FL by 500 ft; ATC assigns it rounded up to FL190."
+  },
+  {
+   "id": "ifr-31",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "AIM 7-2-3; 14 CFR 91.144 · IFR Quick-Review p. 13",
+   "question": "IFR with an altimeter setting above 31.00 that you can't dial in: how are minimums adjusted?",
+   "answer": "Leave 31.00 set, and raise the published ceiling and visibility requirements by 100 ft and 1/4 SM for each 0.1 inHg above 31.00 (departure, destination and alternate). Specific procedures come by NOTAM."
+  },
+  {
+   "id": "ifr-32",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "PHAK ch. 8; IFH ch. 11 · IFR Quick-Review p. 14",
+   "question": "When you select the alternate static source in an unpressurized airplane, how do the instruments respond?",
+   "answer": "Cabin pressure is usually lower than outside static, so the airspeed and altimeter read slightly high and the VSI shows a momentary climb."
+  },
+  {
+   "id": "ifr-33",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "IFH ch. 7 · IFR Quick-Review p. 14",
+   "question": "Primary/supporting method: what are the primary pitch, bank and power instruments in straight-and-level flight?",
+   "answer": "Pitch: altimeter. Bank: heading indicator. Power: airspeed indicator."
+  },
+  {
+   "id": "ifr-34",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "IFH ch. 7 · IFR Quick-Review p. 14",
+   "question": "What are the primary instruments in a stabilized constant-airspeed climb and in a standard-rate level turn?",
+   "answer": "Constant-airspeed climb: pitch = airspeed, bank = heading indicator, power = tachometer/MP. Standard-rate level turn: pitch = altimeter, bank = turn coordinator, power = airspeed."
+  },
+  {
+   "id": "ifr-35",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "IFH ch. 7 · IFR Quick-Review p. 15",
+   "question": "Give the rules of thumb for leveling off and rolling out of turns.",
+   "answer": "Level off: lead by about 10% of the vertical speed (50 ft at 500 fpm). Roll out: lead by about half the bank angle. Small heading changes: bank no more than the degrees to turn, never beyond standard rate."
+  },
+  {
+   "id": "ifr-36",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "IFH ch. 7 · IFR Quick-Review p. 15",
+   "question": "What is the recovery from a nose-high unusual attitude?",
+   "answer": "Nearly simultaneously, in order: (1) add power; (2) lower the nose to prevent a stall; (3) level the wings and center the ball. Pitch is level when airspeed and altimeter stop and reverse."
+  },
+  {
+   "id": "ifr-37",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "IFH ch. 7 · IFR Quick-Review p. 15",
+   "question": "What is the recovery from a nose-low unusual attitude?",
+   "answer": "(1) Reduce power; (2) level the wings using the turn coordinator; (3) raise the nose with smooth back pressure. Level the wings before pulling, to avoid tightening a spiral."
+  },
+  {
+   "id": "ifr-38",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "IFH ch. 7, 11 · IFR Quick-Review p. 15",
+   "question": "How do you recognize a vacuum failure, and what are the partial-panel primary instruments?",
+   "answer": "Attitude and heading indicators drift and disagree with the turn coordinator, altimeter and airspeed; low suction or warning flags. Partial panel: pitch = altimeter (level) or airspeed/VSI (climb/descent); bank = turn coordinator plus magnetic compass/heading; power = airspeed and tach/MP."
+  },
+  {
+   "id": "ifr-39",
+   "deck": "instrument-deep",
+   "category": "Instruments & Attitude Flying",
+   "reference": "AIM 5-4-11 · IFR Quick-Review p. 15",
+   "question": "How do you fly a no-gyro vector or approach?",
+   "answer": "Make standard-rate turns when ATC says \"turn right/left\" and stop when told \"stop turn.\" On a radar approach, after being turned onto final, make half-standard-rate turns."
+  },
+  {
+   "id": "ifr-40",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "AIM 1-1-3 · IFR Quick-Review p. 16",
+   "question": "What is the VOR Minimum Operational Network (MON)?",
+   "answer": "A retained set of VORs so that during a GPS outage you can reach a MON airport (with an ILS or VOR approach) within 100 NM anywhere in the CONUS, with near-continuous VOR coverage at 5,000 AGL (outside the western mountainous area)."
+  },
+  {
+   "id": "ifr-41",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "14 CFR 91.171(d) · IFR Quick-Review p. 16",
+   "question": "How do you do a dual VOR check, and what is the tolerance?",
+   "answer": "Tune both independent VOR receivers (common antenna allowed) to the same VOR and compare indicated bearings: they must agree within 4 degrees."
+  },
+  {
+   "id": "ifr-42",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "AIM 1-1-7 · IFR Quick-Review p. 16",
+   "question": "What is DME accuracy, and how can you tell from the identifier that the VOR portion of a VOR/DME has failed?",
+   "answer": "Accuracy: 1/2 NM or 3% of distance, whichever is greater. The DME ID (1350 Hz) is sent once per 3-4 VOR IDs; if you hear an ID only about every 30 seconds, only the DME is working."
+  },
+  {
+   "id": "ifr-43",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "IFH ch. 9 · IFR Quick-Review p. 16",
+   "question": "When is DME slant-range error negligible?",
+   "answer": "When you are at least 1 NM from the station for each 1,000 ft of height above it (e.g., beyond 5 NM at 5,000 ft above). Directly overhead, DME shows your height in NM."
+  },
+  {
+   "id": "ifr-44",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "PHAK ch. 16 · IFR Quick-Review p. 21",
+   "question": "How do you compute time and distance to a VOR using a bearing change?",
+   "answer": "Turn 90 degrees to the inbound course and time a bearing change. Time to station (min) = seconds elapsed / degrees changed. Distance (NM) = TAS x minutes elapsed / degrees changed."
+  },
+  {
+   "id": "ifr-45",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "IFH ch. 9 · IFR Quick-Review p. 21",
+   "question": "What intercept angle should you use to join a VOR course?",
+   "answer": "About double the difference between your current radial and the desired radial, but no less than 20 and no more than 90 degrees. Lead the turn to avoid overshooting."
+  },
+  {
+   "id": "ifr-46",
+   "deck": "instrument-deep",
+   "category": "VOR, DME & NDB",
+   "reference": "IFH ch. 9 · IFR Quick-Review p. 21",
+   "question": "How much should you lead the turn onto a DME arc, and how do you track it with an RMI?",
+   "answer": "Lead the 90-degree turn by about 0.5 NM at 150 kt groundspeed or less. Fly short straight legs: let the RMI needle fall 5-10 degrees behind the wingtip, then turn toward the station to put it 5-10 degrees ahead."
+  },
+  {
+   "id": "ifr-47",
+   "deck": "instrument-deep",
+   "category": "ILS & Localizer-Type Aids",
+   "reference": "AIM 1-1-9; IFH ch. 9 · IFR Quick-Review p. 17",
+   "question": "How is localizer course width set, and how sensitive is it compared with a VOR?",
+   "answer": "Width is 3-6 degrees, adjusted so full-scale left to full-scale right is 700 ft wide at the threshold (typically 5 degrees). It is about four times as sensitive as a VOR."
+  },
+  {
+   "id": "ifr-48",
+   "deck": "instrument-deep",
+   "category": "ILS & Localizer-Type Aids",
+   "reference": "AIM 1-1-9 · IFR Quick-Review p. 17",
+   "question": "Where is the glideslope antenna, and how should you intercept the glideslope?",
+   "answer": "750-1,250 ft down the runway and 250-650 ft to the side. Intercept from below: false glideslopes and reversed sensing can exist well above the true path."
+  },
+  {
+   "id": "ifr-49",
+   "deck": "instrument-deep",
+   "category": "ILS & Localizer-Type Aids",
+   "reference": "AIM 1-1-9 · IFR Quick-Review p. 17",
+   "question": "Flying inbound on a localizer back course, how does the CDI behave, and what about glideslope indications?",
+   "answer": "A conventional CDI reverse-senses; an HSI set to the front course reads normally. Disregard glideslope signals unless the chart specifies a glideslope for the back course."
+  },
+  {
+   "id": "ifr-50",
+   "deck": "instrument-deep",
+   "category": "ILS & Localizer-Type Aids",
+   "reference": "AIM 1-1-9 · IFR Quick-Review p. 17",
+   "question": "The glideslope fails during an ILS. What can you do?",
+   "answer": "Continue as a localizer (non-precision) approach to the LOC/S-LOC minimums, only if the chart publishes that line."
+  },
+  {
+   "id": "ifr-51",
+   "deck": "instrument-deep",
+   "category": "ILS & Localizer-Type Aids",
+   "reference": "AIM 1-1-9 · IFR Quick-Review p. 18",
+   "question": "Give the lowest DH and RVR for ILS CAT I, CAT II and CAT IIIa.",
+   "answer": "CAT I: 200 ft DH, RVR 2400 (1800 with TDZ and centerline lights, or with AP/FD/HUD). CAT II: 100 ft, RVR 1200. CAT IIIa: below 100 ft or no DH, RVR not less than 700."
+  },
+  {
+   "id": "ifr-52",
+   "deck": "instrument-deep",
+   "category": "ILS & Localizer-Type Aids",
+   "reference": "AIM 1-1-9 · IFR Quick-Review p. 18",
+   "question": "When does a tower protect the ILS critical areas?",
+   "answer": "When the ceiling is below 800 ft or visibility below 2 SM (localizer and glideslope areas, once you pass the OM or its substitute). With ceiling below 200 ft or RVR below 2000, preceding aircraft are also kept clear. Never at non-towered airports."
+  },
+  {
+   "id": "ifr-53",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-17; 1-1-18 · IFR Quick-Review p. 18",
+   "question": "What are the full-scale CDI sensitivities for a non-WAAS GPS in each phase?",
+   "answer": "En route: +/-5 NM. Terminal (departures and within 30 NM of the airport): +/-1 NM. Approach: tightens from +/-1 to +/-0.3 NM starting 2 NM before the FAWP. WAAS LPV/LP/LNAV/VNAV finals use angular scaling like a localizer."
+  },
+  {
+   "id": "ifr-54",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-17 · IFR Quick-Review p. 18",
+   "question": "What do you do with a RAIM alert before versus after the final approach waypoint?",
+   "answer": "Before the FAWP: don't start the approach or descend; proceed to the MAWP and fly the missed. After the FAWP: climb and execute the missed approach."
+  },
+  {
+   "id": "ifr-55",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-17 · IFR Quick-Review p. 19",
+   "question": "On a GPS approach, the receiver doesn't show approach mode active by 2 NM before the FAWP. What do you do?",
+   "answer": "Don't descend. Fly to the MAWP and execute the missed approach. (Approach mode activates only if armed before 2 NM out and integrity is available.)"
+  },
+  {
+   "id": "ifr-56",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-17; 1-1-18 · IFR Quick-Review p. 19",
+   "question": "For an RNAV (GPS) approach, when should you be established on the final course, and how should vectors to final be handled?",
+   "answer": "Established by 2 NM before the FAWP; avoid accepting vectors that intercept inside that point. Use the receiver's vectors-to-final mode if available (or OBS mode per the manual), and keep the assigned altitude until on a published segment."
+  },
+  {
+   "id": "ifr-57",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-17 · IFR Quick-Review p. 19",
+   "question": "With a non-WAAS GPS, how does the receiver behave at the MAWP?",
+   "answer": "It does not sequence past the MAWP automatically: after crossing it, you must activate the missed approach. Never turn before the MAWP."
+  },
+  {
+   "id": "ifr-58",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-2-3 · IFR Quick-Review p. 19",
+   "question": "What can an IFR-approved GPS substitute for, even if the chart says ADF or DME required?",
+   "answer": "Determining position or distance from a VOR, NDB, locator or DME fix; identifying fixes defined by crossing radials/bearings; navigating to/from these NAVAIDs; holding over them or a DME fix; flying DME arcs. Also when the NAVAID is out of service."
+  },
+  {
+   "id": "ifr-59",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-2-3 · IFR Quick-Review p. 19",
+   "question": "What may GPS NOT substitute for?",
+   "answer": "(1) The NAVAID providing lateral guidance on the final segment, unless the title says \"or GPS\" (a VOR/NDB final may be flown by GPS only if that NAVAID is working and monitored); (2) a localizer or back course without raw localizer data displayed; (3) any procedure NOTAMed NA."
+  },
+  {
+   "id": "ifr-60",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-18 · IFR Quick-Review p. 20",
+   "question": "On a WAAS approach, the vertical guidance flags but lateral guidance remains. What can you do?",
+   "answer": "The receiver won't automatically fail down to LNAV. You may continue to the LNAV MDA if your operating rules allow changing the approach type after starting; otherwise go missed."
+  },
+  {
+   "id": "ifr-61",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-18 · IFR Quick-Review p. 20",
+   "question": "What does a WAAS \"MAY NOT BE AVBL\" NOTAM mean if the receiver still annunciates LPV?",
+   "answer": "The NOTAM is a planning forecast. If the receiver annunciates LPV (or LNAV/VNAV) once the approach is active, you may fly to that line of minima."
+  },
+  {
+   "id": "ifr-62",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-1-18; TPP legend · IFR Quick-Review p. 20",
+   "question": "What does a \"W\" in the notes of an RNAV (GPS) approach chart mean?",
+   "answer": "WAAS vertical outages may occur daily there without a site-specific NOTAM or ATC advisory. Plan to use LNAV or circling minima."
+  },
+  {
+   "id": "ifr-63",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-2-4 · IFR Quick-Review p. 20",
+   "question": "What are signs of GPS jamming or spoofing, and what should you do?",
+   "answer": "Position jumps, wrong time, position-error warnings, or other pilots reporting errors. Cross-check with VOR/DME, revert to conventional navigation, tell ATC promptly, and file a report after the flight. Preflight: check GPS/WAAS NOTAMs and plan conventional approaches and extra fuel."
+  },
+  {
+   "id": "ifr-64",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 5-3-4 · IFR Quick-Review p. 20",
+   "question": "What altitudes do Q-routes and T-routes cover?",
+   "answer": "Q-routes: 18,000 MSL through FL450 (high charts). T-routes: 1,200 AGL up to but not including 18,000 MSL (low charts)."
+  },
+  {
+   "id": "ifr-65",
+   "deck": "instrument-deep",
+   "category": "GPS, WAAS & RNAV",
+   "reference": "AIM 1-2-2; 5-4-18 · IFR Quick-Review p. 20",
+   "question": "What does \"RNAV (RNP)\" in an approach title mean?",
+   "answer": "RNP AR (authorization required): special FAA approval for crew, aircraft and operation; requires RF legs and scalable RNP, with finals as low as RNP 0.1."
+  },
+  {
+   "id": "ifr-66",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AIM 7-1-6 · IFR Quick-Review p. 22",
+   "question": "What are the maximum valid times of AIRMETs, SIGMETs, Convective SIGMETs and CWAs?",
+   "answer": "G-AIRMET: up to 12 hours (snapshots no more than 3 hr apart, issued every 6 hr). SIGMET: up to 4 hours (6 hr for volcanic ash or tropical cyclone). Convective SIGMET: 2 hours (moving to 1 hour about Dec 1, 2026 per NWS SCN 26-85; verify). CWA: up to 2 hours.",
+   "glance": [
+    "G-AIRMET: 12 hr",
+    "SIGMET: 4 hr (6 VA/TC)",
+    "Conv. SIGMET: 2 hr -> 1 hr",
+    "CWA: 2 hr"
+   ]
+  },
+  {
+   "id": "ifr-67",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AIM 7-1-6 · IFR Quick-Review p. 22",
+   "question": "Is the text AIRMET still issued for the CONUS?",
+   "answer": "No. Over the CONUS, AIRMETs are graphical only (G-AIRMET); the text product ended January 27, 2025. Alaska and Hawaii still issue text AIRMETs."
+  },
+  {
+   "id": "ifr-68",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AIM 7-1-6 · IFR Quick-Review p. 23",
+   "question": "What hazards does any Convective SIGMET imply even if not stated?",
+   "answer": "Severe or greater turbulence, severe icing, and low-level wind shear."
+  },
+  {
+   "id": "ifr-69",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AWH (FAA-H-8083-28) · IFR Quick-Review p. 23",
+   "question": "What area does a TAF cover, and how often and for how long is it issued?",
+   "answer": "The area within 5 SM of the center of the airport's runway complex. Issued four times daily (00, 06, 12, 18Z), valid for 24 or 30 hours. An amended TAF replaces the previous one immediately."
+  },
+  {
+   "id": "ifr-70",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AWH (FAA-H-8083-28) · IFR Quick-Review p. 24",
+   "question": "In a TAF, what do FM, TEMPO and PROB30 mean?",
+   "answer": "FM: a new forecast from that time, all elements restated. TEMPO: temporary changes lasting under 1 hour each and under half the period in total. PROB30: 30% chance of thunderstorms or precipitation in the period."
+  },
+  {
+   "id": "ifr-71",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AIM 7-1-7 · IFR Quick-Review p. 23",
+   "question": "Define LIFR, IFR and MVFR flight categories.",
+   "answer": "LIFR: ceiling below 500 ft and/or visibility below 1 SM. IFR: ceiling 500 to below 1,000 ft and/or visibility 1 to below 3 SM. MVFR: ceiling 1,000-3,000 ft and/or visibility 3-5 SM."
+  },
+  {
+   "id": "ifr-72",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AIM 7-1-18 · IFR Quick-Review p. 23",
+   "question": "When must ATC solicit PIREPs?",
+   "answer": "When ceilings are at or below 5,000 ft, visibility at or below 5 SM, or there are thunderstorms, light or greater icing, moderate or greater turbulence, wind shear, or volcanic ash."
+  },
+  {
+   "id": "ifr-73",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AWH (FAA-H-8083-28) · IFR Quick-Review p. 23",
+   "question": "Decode winds aloft groups 7545 and 750252.",
+   "answer": "7545: direction above 50 means add 100 kt and subtract 50 from direction: 250 degrees at 145 kt. 750252: 250 degrees at 102 kt, -52 C (minus sign omitted above 24,000 ft). 9900 = light and variable."
+  },
+  {
+   "id": "ifr-74",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "NWS SCN 26-47; AWC GFA · IFR Quick-Review p. 23",
+   "question": "What replaced the FB winds and temperatures aloft tables, and when?",
+   "answer": "The NWS stopped the FB tables on Nov 3, 2026. Use the GFA Winds and Temperature tabs (every 3,000 ft to FL300, then 6,000 ft to FL480)."
+  },
+  {
+   "id": "ifr-75",
+   "deck": "instrument-deep",
+   "category": "Weather Products",
+   "reference": "AIM 7-1-9 · IFR Quick-Review p. 22",
+   "question": "What are the limits of FIS-B and data-link NEXRAD?",
+   "answer": "FIS-B is free over the 978 MHz UAT link to ADS-B In receivers. Imagery can be 15-20 minutes older than its timestamp, so use it only for strategic avoidance, never to pick a path through storms."
+  },
+  {
+   "id": "ifr-76",
+   "deck": "instrument-deep",
+   "category": "Weather Hazards",
+   "reference": "AIM 7-1-21 · IFR Quick-Review p. 27",
+   "question": "Define light, moderate, severe and extreme turbulence, and the duration terms.",
+   "answer": "Light: slight erratic changes, slight belt strain. Moderate: definite changes, always in control, airspeed varies. Severe: large abrupt changes, momentary loss of control. Extreme: practically impossible to control. Occasional <1/3 of the time, intermittent 1/3-2/3, continuous >2/3."
+  },
+  {
+   "id": "ifr-77",
+   "deck": "instrument-deep",
+   "category": "Weather Hazards",
+   "reference": "AWH ch. 19 · IFR Quick-Review p. 27",
+   "question": "What happens on approach when a headwind shears to a tailwind?",
+   "answer": "Airspeed drops, the nose pitches down, and you sink below the glideslope. (A tailwind shearing to a headwind makes airspeed rise and you balloon above.)"
+  },
+  {
+   "id": "ifr-78",
+   "deck": "instrument-deep",
+   "category": "Weather Hazards",
+   "reference": "AIM 7-1-26 · IFR Quick-Review p. 28",
+   "question": "How far should you stay from a severe thunderstorm, and what other avoidance rules apply?",
+   "answer": "At least 20 miles, especially under the anvil. Don't treat a gap of 20-30 miles or less between intense echoes as safe. If storms cover 6/10 of an area, avoid the whole area. Tops of 35,000 ft or higher are extremely hazardous."
+  },
+  {
+   "id": "ifr-79",
+   "deck": "instrument-deep",
+   "category": "Weather Hazards",
+   "reference": "AIM 7-1-19 · IFR Quick-Review p. 28",
+   "question": "Define trace, light, moderate and severe icing.",
+   "answer": "Trace: ice becomes noticeable. Light: occasional cycling of deicing needed. Moderate: frequent cycling needed, leave as soon as possible. Severe: protection can't keep up, ice forms aft of protected areas; exit immediately."
+  },
+  {
+   "id": "ifr-80",
+   "deck": "instrument-deep",
+   "category": "Weather Hazards",
+   "reference": "AWH ch. 20 · IFR Quick-Review p. 28",
+   "question": "You encounter ice pellets in flight. What does it tell you?",
+   "answer": "There is freezing rain at a higher altitude (a warm layer aloft above sub-freezing air)."
+  },
+  {
+   "id": "ifr-81",
+   "deck": "instrument-deep",
+   "category": "Weather Hazards",
+   "reference": "IFH ch. 10; AC 91-74B · IFR Quick-Review p. 29",
+   "question": "You pick up structural ice. What actions should you take?",
+   "answer": "Exit the moisture or climb/descend to warmer air; tell ATC (declare an emergency if not certified). Pitot heat and protection on; hold extra airspeed. Hand-fly periodically. Land faster on a longer runway, and consider partial or no flaps to avoid a tailplane stall unless the AFM says otherwise."
+  },
+  {
+   "id": "ifr-82",
+   "deck": "instrument-deep",
+   "category": "Airspace & ADS-B",
+   "reference": "14 CFR 91.225 · IFR Quick-Review p. 30",
+   "question": "Where is ADS-B Out required?",
+   "answer": "Class A, B and C; within the 30 NM Mode C veil; above the ceiling of Class C up to 10,000 MSL; Class E at and above 10,000 MSL (48 states/DC) except at and below 2,500 AGL; Class E over the Gulf of America at/above 3,000 MSL within 12 NM of the coast."
+  },
+  {
+   "id": "ifr-83",
+   "deck": "instrument-deep",
+   "category": "Airspace & ADS-B",
+   "reference": "14 CFR 91.215(d); 91.225(g) · IFR Quick-Review p. 31",
+   "question": "Your transponder or ADS-B Out fails. How do you get authorization to continue?",
+   "answer": "Request it from the ATC facility responsible for the airspace, at any time; it may authorize flight to the destination (with stops) or to a repair shop. For an aircraft not equipped: transponder deviation at least 1 hour before; ADS-B via the FAA web tool 1-24 hours before."
+  },
+  {
+   "id": "ifr-84",
+   "deck": "instrument-deep",
+   "category": "Airspace & ADS-B",
+   "reference": "AIM 3-2-1 · IFR Quick-Review p. 30",
+   "question": "In which airspace classes does ATC separate IFR from VFR traffic?",
+   "answer": "Class A, B and C. In Class D and E, ATC separates IFR and Special VFR traffic only; in Class G there is no IFR separation."
+  },
+  {
+   "id": "ifr-85",
+   "deck": "instrument-deep",
+   "category": "Airspace & ADS-B",
+   "reference": "14 CFR 91.131(c) · IFR Quick-Review p. 30",
+   "question": "What navigation equipment is required for IFR in Class B?",
+   "answer": "An operable VOR or TACAN receiver, or a suitable RNAV system."
+  },
+  {
+   "id": "ifr-86",
+   "deck": "instrument-deep",
+   "category": "Airspace & ADS-B",
+   "reference": "14 CFR 91.155 · IFR Quick-Review p. 31",
+   "question": "What are the VFR minimums in Class C, D and E below 10,000 MSL, and in Class E at or above 10,000 MSL?",
+   "answer": "Below 10,000 MSL: 3 SM; 500 below, 1,000 above, 2,000 horizontal. Class E at/above 10,000 MSL: 5 SM; 1,000 below, 1,000 above, 1 SM horizontal."
+  },
+  {
+   "id": "ifr-87",
+   "deck": "instrument-deep",
+   "category": "Airspace & ADS-B",
+   "reference": "AIM 3-4-3 · IFR Quick-Review p. 32",
+   "question": "Under IFR, how does ATC handle a joint-use restricted area?",
+   "answer": "If it's not active and released to the FAA, ATC routes you through without a specific clearance. If active, ATC clears you around it unless you have an approved altitude reservation or the using agency's permission."
+  },
+  {
+   "id": "ifr-88",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 5-1-6; 5-1-13; 5-1-15 · IFR Quick-Review p. 34",
+   "question": "When should you file an IFR flight plan, and what happens if you never depart or cancel?",
+   "answer": "File at least 30 minutes before departure. Centers drop a plan about 2 hours after the proposed departure if not activated. After landing at a non-towered field, cancel promptly or search and rescue begins about 30 minutes after your ETA."
+  },
+  {
+   "id": "ifr-89",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 5-1-15 · IFR Quick-Review p. 34",
+   "question": "When may you cancel IFR in flight?",
+   "answer": "Only when you're in VFR conditions and outside Class A airspace. IFR separation ends at cancellation."
+  },
+  {
+   "id": "ifr-90",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 4-4-9; P/CG · IFR Quick-Review p. 34",
+   "question": "You request a pop-up IFR clearance while below the minimum IFR altitude. Who provides obstacle clearance?",
+   "answer": "You do, until you reach the MEA/MIA/MVA/OROCA. Climb in VFR conditions or accept the clearance only if you can maintain terrain and obstacle clearance yourself; otherwise tell ATC your intentions."
+  },
+  {
+   "id": "ifr-91",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 5-1-6; AIM Appendix 4 · IFR Quick-Review p. 35",
+   "question": "On an ICAO flight plan, what do the Item 10a codes S, D, G, B, R and Z mean?",
+   "answer": "S: standard VHF comm/VOR/ILS. D: DME. G: GNSS. B: LPV (SBAS approach). R: PBN approved (details in Item 18 PBN/). Z: other equipment, described in Item 18."
+  },
+  {
+   "id": "ifr-92",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 1-1-18; 5-4-5 · IFR Quick-Review p. 36",
+   "question": "For alternate planning, are LPV and LNAV/VNAV approaches treated as precision?",
+   "answer": "No. For alternate minimums they count as non-precision (standard 800-2), even though they are flown to a DA."
+  },
+  {
+   "id": "ifr-93",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 1-1-17 · IFR Quick-Review p. 36",
+   "question": "With a non-WAAS GPS (TSO-C129/C196), what may you plan at an alternate?",
+   "answer": "An approach not relying on GPS. Exception: with FDE and a RAIM prediction, you may plan a GPS approach at either the destination or the alternate, not both, using LNAV or circling minima. Never plan GPS substitution on a conventional approach at the alternate."
+  },
+  {
+   "id": "ifr-94",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "AIM 1-1-18 · IFR Quick-Review p. 36",
+   "question": "With a WAAS GPS (TSO-C145/C146), how do you plan a GPS approach at the alternate?",
+   "answer": "GPS approaches may be planned at both destination and alternate. At the alternate, plan on the LNAV or circling minima and use non-precision alternate weather minimums. On arrival, you may fly any available approach, including LPV."
+  },
+  {
+   "id": "ifr-95",
+   "deck": "instrument-deep",
+   "category": "Flight Planning & Alternates",
+   "reference": "14 CFR 91.169(c) · IFR Quick-Review p. 36",
+   "question": "If you divert to your alternate, must you use the alternate minimums?",
+   "answer": "No. Alternate minimums are for planning only; on arrival, fly any available approach to its published landing minimums."
+  },
+  {
+   "id": "ifr-96",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "P/CG; AIM 5-3-7 · IFR Quick-Review p. 35",
+   "question": "Define MEA.",
+   "answer": "Minimum en route altitude: the lowest published altitude between fixes that assures acceptable navigation signal coverage and meets obstacle clearance for the entire segment. An \"MEA GAP\" marks a signal gap."
+  },
+  {
+   "id": "ifr-97",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "P/CG; 14 CFR 91.177 · IFR Quick-Review p. 35",
+   "question": "Define MOCA and when you may fly at it.",
+   "answer": "Minimum obstruction clearance altitude: provides obstacle clearance for the whole segment, but navigation signal coverage only within 22 NM of the VOR. You may descend below the MEA to the MOCA only within 22 NM of the VOR (reasonable estimate)."
+  },
+  {
+   "id": "ifr-98",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "P/CG; 14 CFR 91.177(b) · IFR Quick-Review p. 35",
+   "question": "Define MCA, and when must you begin climbing to a higher MEA?",
+   "answer": "Minimum crossing altitude: the lowest altitude at which to cross a fix when proceeding toward a higher MEA. Without an MCA, begin climbing immediately after passing the fix where the higher minimum starts."
+  },
+  {
+   "id": "ifr-99",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "P/CG · IFR Quick-Review p. 35",
+   "question": "Define MRA.",
+   "answer": "Minimum reception altitude: the lowest altitude at which an intersection can be identified using the charted NAVAIDs."
+  },
+  {
+   "id": "ifr-100",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "P/CG; AIM 5-5-6 · IFR Quick-Review p. 35",
+   "question": "Define MVA and how it relates to the MEA.",
+   "answer": "Minimum vectoring altitude: the lowest altitude at which ATC will vector you (except on radar approaches, departures and missed approaches). It meets IFR obstacle clearance and may be lower than the MEA."
+  },
+  {
+   "id": "ifr-101",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "P/CG; FAA Chart User's Guide · IFR Quick-Review p. 35",
+   "question": "Define OROCA, and what doesn't it guarantee?",
+   "answer": "Off-route obstruction clearance altitude: 1,000 ft obstacle clearance (2,000 ft in mountainous areas) in a lat/long grid. It is not assessed for navigation, radar or communication coverage."
+  },
+  {
+   "id": "ifr-102",
+   "deck": "instrument-deep",
+   "category": "Minimum IFR Altitudes",
+   "reference": "AIM 5-4-5 · IFR Quick-Review p. 50",
+   "question": "What is the MSA, what does it guarantee, and what radius does it cover?",
+   "answer": "Minimum safe altitude, for emergency use: 1,000 ft obstacle clearance within normally 25 NM of the facility or waypoint (up to 30 NM for conventional procedures). Navigation signal coverage isn't assured. Sector bearings are magnetic toward the center."
+  },
+  {
+   "id": "ifr-103",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "14 CFR 91.175(f) · IFR Quick-Review p. 37",
+   "question": "What are standard takeoff minimums, and who must follow them?",
+   "answer": "Parts 121/125/129/135: 1 SM (RVR 5000) for airplanes with 1-2 engines; 1/2 SM (RVR 2400) for more than 2 engines, unless published otherwise. Part 91 has no takeoff minimums (except fractional programs and military airports)."
+  },
+  {
+   "id": "ifr-104",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-9 · IFR Quick-Review p. 37",
+   "question": "Who is responsible for obstacle clearance if a Part 91 pilot departs IFR without an ODP, SID, radar vectors or DVA headings?",
+   "answer": "The pilot. The AIM strongly encourages filing and flying a DP at night, in marginal VMC and in IMC."
+  },
+  {
+   "id": "ifr-105",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-9 · IFR Quick-Review p. 37",
+   "question": "What are \"low, close-in obstacles\" in the takeoff notes, and why do they matter?",
+   "answer": "Obstacles within 1 NM of the departure end of the runway and up to 200 ft above it. They don't raise takeoff minimums, so you must see and avoid them, which may need roughly a 300 ft ceiling and 1 NM visibility."
+  },
+  {
+   "id": "ifr-106",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-9 · IFR Quick-Review p. 37",
+   "question": "What is a diverse departure and how is it flown?",
+   "answer": "From a runway at an airport with an instrument approach, with standard takeoff minimums and no ODP: climb straight ahead to 400 ft above the DER, then turn in any direction, climbing at least 200 ft/NM to the minimum IFR altitude."
+  },
+  {
+   "id": "ifr-107",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-9 · IFR Quick-Review p. 38",
+   "question": "What is a Diverse Vector Area (DVA)?",
+   "answer": "An area assessed to diverse-departure criteria where ATC may vector departures in any direction below the MVA/MIA. The DVA's design provides obstacle clearance; you must climb at least 200 ft/NM (or the published gradient) and ATC can't level you below the MVA/MIA."
+  },
+  {
+   "id": "ifr-108",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-9 · IFR Quick-Review p. 38",
+   "question": "What is a Visual Climb Over Airport (VCOA) and how do you use it?",
+   "answer": "An option to climb visually over the airport to a published \"at or above\" altitude instead of meeting a steep climb gradient. Tell ATC when requesting your clearance, have the published VCOA weather, stay within the visibility distance, then proceed on the route or clearance."
+  },
+  {
+   "id": "ifr-109",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-8; JO 7110.65 · IFR Quick-Review p. 38",
+   "question": "If ATC vectors you off a SID, what happens to its altitude and speed restrictions?",
+   "answer": "The SID is canceled along with its published restrictions (unless ATC says to expect to resume it). ATC assigns an altitude and, if needed, a speed. To resume, ATC restates them or says \"climb via SID.\""
+  },
+  {
+   "id": "ifr-110",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-7 · IFR Quick-Review p. 39",
+   "question": "What do release time, \"hold for release,\" and EDCT mean?",
+   "answer": "Release time: the earliest you may depart IFR. Hold for release: don't depart on the IFR clearance until released (you may cancel and depart VFR). EDCT: assigned runway release time under a traffic program; you still need a takeoff clearance, and should depart within +/-5 minutes of it."
+  },
+  {
+   "id": "ifr-111",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 5-2-9 · IFR Quick-Review p. 40",
+   "question": "What does \"climb via\" a SID mean, and \"except maintain\"?",
+   "answer": "Climb via: fly the lateral path and climb to meet all published and assigned altitude and speed restrictions up to the top altitude. \"Except maintain (altitude)\" means fly the procedure but stop climbing at that altitude."
+  },
+  {
+   "id": "ifr-112",
+   "deck": "instrument-deep",
+   "category": "Departures & Clearances",
+   "reference": "AIM 4-4-12; 5-4-1 · IFR Quick-Review p. 40",
+   "question": "How closely must you hold an assigned speed, and where won't ATC assign speeds?",
+   "answer": "Within +/-10 kt (you may refuse a speed unsafe for your airplane). ATC won't assign speeds inside the FAF or within 5 NM of the runway, whichever is closer to the runway. An approach clearance ends assigned speeds unless restated."
+  },
+  {
+   "id": "ifr-113",
+   "deck": "instrument-deep",
+   "category": "En Route & Holding",
+   "reference": "AIM 4-4-8; 5-5-13 · IFR Quick-Review p. 40",
+   "question": "What rules apply on a VFR-on-top clearance?",
+   "answer": "You must request it. Fly VFR cruising altitudes and VFR cloud/visibility minimums, while also following IFR rules (minimum IFR altitudes, position reports, clearance). You're responsible for seeing and avoiding traffic. Not allowed in Class A; report altitude changes."
+  },
+  {
+   "id": "ifr-114",
+   "deck": "instrument-deep",
+   "category": "En Route & Holding",
+   "reference": "AIM 5-3-8 · IFR Quick-Review p. 41",
+   "question": "ATC tells you to hold at a fix with no holding instructions and the hold isn't charted. What do you do?",
+   "answer": "Ask for instructions before reaching the fix. If you can't get them, hold on the course on which you arrived, with right turns, and request further clearance."
+  },
+  {
+   "id": "ifr-115",
+   "deck": "instrument-deep",
+   "category": "En Route & Holding",
+   "reference": "IFH ch. 10 · IFR Quick-Review p. 41",
+   "question": "What are the 5 T's?",
+   "answer": "At the fix and at each turn: Turn (to the heading), Time (start timing), Twist (set the course), Throttle (adjust speed), Talk (make required reports)."
+  },
+  {
+   "id": "ifr-116",
+   "deck": "instrument-deep",
+   "category": "En Route & Holding",
+   "reference": "AIM 5-3-8 · IFR Quick-Review p. 42",
+   "question": "How do you correct for wind in a holding pattern?",
+   "answer": "Outbound, apply about three times the inbound wind correction angle (e.g., 8 left inbound = 24 right outbound). Adjust outbound time so the inbound leg meets the required time."
+  },
+  {
+   "id": "ifr-117",
+   "deck": "instrument-deep",
+   "category": "En Route & Holding",
+   "reference": "AIM 5-3-8 · IFR Quick-Review p. 42",
+   "question": "What nonstandard holding speed limits might apply?",
+   "answer": "210 KIAS where charted for holds 6,001-14,000 ft; 175 KIAS on some holds on approach charts; 310 KIAS at Air Force fields and in climb-in holds, 230 at Navy fields (unless published). 91.117's 250 kt below 10,000 MSL still applies. Be at or below the holding speed 3 minutes before reaching the fix."
+  },
+  {
+   "id": "ifr-118",
+   "deck": "instrument-deep",
+   "category": "En Route & Holding",
+   "reference": "AIM 5-5-15 · IFR Quick-Review p. 42",
+   "question": "What does \"minimum fuel\" mean, and how does it differ from an emergency?",
+   "answer": "Minimum fuel: you can accept no undue delay at your destination. It's an advisory, not priority handling. If you need priority to land safely, declare an emergency and report fuel remaining in minutes."
+  },
+  {
+   "id": "ifr-119",
+   "deck": "instrument-deep",
+   "category": "Lost Comms & Emergencies",
+   "reference": "AIM 6-4-1; 6-4-2 · IFR Quick-Review p. 42",
+   "question": "What should you do first when you suspect lost communications?",
+   "answer": "Check volume, squelch, frequency, headset/mic jacks, audio panel and the other radio. Then squawk 7600 and try the previous frequency, Flight Service, or 121.5, while monitoring a NAVAID voice feature. Another aircraft may relay."
+  },
+  {
+   "id": "ifr-120",
+   "deck": "instrument-deep",
+   "category": "Lost Comms & Emergencies",
+   "reference": "AIM 6-4-1; 14 CFR 91.185(b) · IFR Quick-Review p. 42",
+   "question": "In VFR conditions with lost comms, you must land \"as soon as practicable.\" What does that mean?",
+   "answer": "Not \"as soon as possible\": use judgment. You needn't land at an unsuitable airport or short of a destination that's only minutes away."
+  },
+  {
+   "id": "ifr-121",
+   "deck": "instrument-deep",
+   "category": "Lost Comms & Emergencies",
+   "reference": "14 CFR 91.185(c)(3)(ii) · IFR Quick-Review p. 43",
+   "question": "Lost comms in IMC: your clearance limit is not a fix where an approach begins. When do you leave it?",
+   "answer": "At the EFC time if received; otherwise upon arrival over the limit. Then proceed to a fix where an approach begins and start descent and approach as close as possible to the ETA (based on filed or amended time en route)."
+  },
+  {
+   "id": "ifr-122",
+   "deck": "instrument-deep",
+   "category": "Lost Comms & Emergencies",
+   "reference": "14 CFR 91.125; AIM 4-3-13 · IFR Quick-Review p. 43",
+   "question": "What do the light gun signals mean for an aircraft in flight?",
+   "answer": "Steady green: cleared to land. Flashing green: return for landing. Steady red: give way and continue circling. Flashing red: airport unsafe, don't land. Alternating red/green: exercise extreme caution."
+  },
+  {
+   "id": "ifr-123",
+   "deck": "instrument-deep",
+   "category": "Lost Comms & Emergencies",
+   "reference": "AIM 4-1-20 · IFR Quick-Review p. 54",
+   "question": "When changing transponder codes, what should you avoid?",
+   "answer": "Passing through 7500, 7600 or 7700. For example, go from 2700 to 7200 via 2200. Press IDENT only when ATC asks."
+  },
+  {
+   "id": "ifr-124",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "TERPS (FAA Order 8260.3); IPH ch. 4 · IFR Quick-Review p. 44",
+   "question": "What obstacle clearance does each approach segment provide?",
+   "answer": "Initial: 1,000 ft. Intermediate: 500 ft. Final (non-precision straight-in): 250 ft (300 ft for an NDB with a FAF). Circling: 300 ft within the circling area. Vertically guided finals use a sloping surface.",
+   "glance": [
+    "Initial 1,000",
+    "Intermediate 500",
+    "Final NPA 250",
+    "Circling 300"
+   ]
+  },
+  {
+   "id": "ifr-125",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-9 · IFR Quick-Review p. 44",
+   "question": "On a procedure turn with an altitude at the PT fix, when may you descend?",
+   "answer": "Stay at or above the fix altitude until passing it outbound; then descend to the PT altitude, but no lower until established inbound. Max 200 KIAS from first crossing the IAF until the turn is complete."
+  },
+  {
+   "id": "ifr-126",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-5 · IFR Quick-Review p. 44",
+   "question": "How are TAA altitudes used, and how do you determine which area you're in?",
+   "answer": "TAA altitudes are for normal operations (at least 1,000 ft obstacle clearance), unlike MSA. Determine the area from your magnetic bearing to the fix labeled IF/IAF, not a base-leg IAF."
+  },
+  {
+   "id": "ifr-127",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "14 CFR 91.175(i); AIM 5-5-4 · IFR Quick-Review p. 45",
+   "question": "You're cleared for the approach while being vectored, off any published route. What altitude do you fly?",
+   "answer": "Maintain the last assigned altitude until established on a segment of a published route or the approach; then published altitudes apply."
+  },
+  {
+   "id": "ifr-128",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-21; 5-4-20 · IFR Quick-Review p. 45",
+   "question": "You lose sight of the airport while circling. What do you do?",
+   "answer": "Make a climbing turn toward the landing runway, then join the missed approach course. You may need extra climb while still within the circling area, since joining that course doesn't guarantee obstacle clearance."
+  },
+  {
+   "id": "ifr-129",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-7 · IFR Quick-Review p. 46",
+   "question": "If you fly an approach faster than your category's speed range, which minimums apply?",
+   "answer": "Those of the higher category matching your speed (e.g., a Category B airplane circling at 145 kt uses Category D minimums)."
+  },
+  {
+   "id": "ifr-130",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-20 · IFR Quick-Review p. 47",
+   "question": "What does a letter designation like \"VOR-A\" mean?",
+   "answer": "Only circling minimums are published, because the final course is more than 30 degrees from the runway or the descent gradient is too steep. You may still land straight-in if in position for a normal approach."
+  },
+  {
+   "id": "ifr-131",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-20; 14 CFR 91.126(b) · IFR Quick-Review p. 47",
+   "question": "At a non-towered airport, in which direction do you circle, and what other limits apply?",
+   "answer": "Left turns unless the airport has right traffic or a circling restriction applies; follow chart notes like \"Circling NA E of Rwy 17.\" Stay within the circling radius, use no more than about 30 degrees of bank, and touch down in the first third."
+  },
+  {
+   "id": "ifr-132",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-5 · IFR Quick-Review p. 47",
+   "question": "What if you can't identify the VDP, and on RNAV approaches which minima use it?",
+   "answer": "Fly the approach as if no VDP were published. On RNAV (GPS) approaches, the VDP applies only to LP and LNAV minima, not LPV or LNAV/VNAV."
+  },
+  {
+   "id": "ifr-133",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-5 · IFR Quick-Review p. 48",
+   "question": "What is a VDA and what protection does it provide below the MDA?",
+   "answer": "An advisory, computed descent angle (typically 3 degrees) from the FAF or stepdown fix to the TCH on non-precision approaches. All published altitudes still apply, and it gives no obstacle protection below the MDA."
+  },
+  {
+   "id": "ifr-134",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-5; TPP legend · IFR Quick-Review p. 48",
+   "question": "What does a \"Visual Segment - Obstacles\" note in the profile mean?",
+   "answer": "Obstacles below the MDA penetrate the normal visual descent path, so no VDA is published. Descend only with visual reference, and don't follow a GPS-computed angle below the MDA."
+  },
+  {
+   "id": "ifr-135",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "IFH; AIM 5-4-5 · IFR Quick-Review p. 48",
+   "question": "How do you estimate the distance of a VDP from the threshold, and its timing from the FAF?",
+   "answer": "Distance (NM) = HAT / 300 (e.g., 600 ft HAT = 2 NM). Time from FAF = FAF-to-MAP time minus (HAT / 10) seconds (valid near 120 kt GS)."
+  },
+  {
+   "id": "ifr-136",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AC 120-108A · IFR Quick-Review p. 48",
+   "question": "What is a CDFA and why use a derived DA?",
+   "answer": "Continuous descent final approach: one stabilized descent on the VDA or a computed rate instead of dive-and-drive. Since you arrive at the MDA descending, add a small buffer (e.g., MDA + 50 ft) as a derived DA so a missed approach won't sink below the MDA."
+  },
+  {
+   "id": "ifr-137",
+   "deck": "instrument-deep",
+   "category": "Approaches",
+   "reference": "AIM 5-4-5 · IFR Quick-Review p. 51",
+   "question": "On an ILS or LOC approach chart, do final-segment stepdown fix altitudes apply to the ILS?",
+   "answer": "No, they apply only to the LOC (MDA) minimums. Likewise, stepdowns on the final of an LPV or LNAV/VNAV approach don't apply when flown to the DA (they always apply before the final segment)."
+  },
+  {
+   "id": "ifr-138",
+   "deck": "instrument-deep",
+   "category": "Approach Minimums",
+   "reference": "TPP Inoperative Components table · IFR Quick-Review p. 46",
+   "question": "The ALSF or MALSR is inoperative. How do straight-in visibility minimums change?",
+   "answer": "ILS, PAR, LPV and GLS: +1/4 SM. Other approaches: +1/2 SM. (For MALSF/MALS/SSALF/SSALS/SALS: +1/4 SM for all.) If more than one component is inoperative, apply only the largest single increase."
+  },
+  {
+   "id": "ifr-139",
+   "deck": "instrument-deep",
+   "category": "Approach Minimums",
+   "reference": "TPP Inoperative Components table · IFR Quick-Review p. 46",
+   "question": "ILS minimums are RVR 1800. What do they become if the TDZ or centerline lights are inoperative, or the approach lights?",
+   "answer": "TDZ or centerline lights out: RVR 2400. Approach lights out: RVR 4000. RVR equipment out: 1/2 SM."
+  },
+  {
+   "id": "ifr-140",
+   "deck": "instrument-deep",
+   "category": "Approach Minimums",
+   "reference": "AIM 7-3-4; 7-3-5 · IFR Quick-Review p. 46",
+   "question": "What is a cold temperature airport, and how do you apply corrections?",
+   "answer": "A snowflake and temperature (C) on the chart. When the reported temperature is at or below it, add the AIM table correction to the required segments (all, or those on the FAA CTA list). Request corrected altitudes from ATC (except final segment). Never correct SID, ODP or STAR altitudes or change the altimeter setting."
+  },
+  {
+   "id": "ifr-141",
+   "deck": "instrument-deep",
+   "category": "Approach Minimums",
+   "reference": "AIM 7-3-1 (table 7-3-1) · IFR Quick-Review p. 47",
+   "question": "Using the AIM cold temperature table at -20 C, how much is added to an altitude 1,000 ft above the airport?",
+   "answer": "About 140 ft (round to 100 or up to 200 ft; for the DA/MDA, never round down). At -10 C it is about 100 ft."
+  },
+  {
+   "id": "ifr-142",
+   "deck": "instrument-deep",
+   "category": "Approach Minimums",
+   "reference": "14 CFR 91.175(h) · IFR Quick-Review p. 47",
+   "question": "Convert RVR 2400, 4000 and 5000 to statute miles.",
+   "answer": "RVR 2400 = 1/2 SM; 4000 = 3/4 SM; 5000 = 1 SM. (1600 = 1/4, 3200 = 5/8, 4500 = 7/8, 6000 = 1 1/4.) Between values, use the next higher RVR; don't interpolate."
+  },
+  {
+   "id": "ifr-143",
+   "deck": "instrument-deep",
+   "category": "Approach Minimums",
+   "reference": "TPP legend; AIM 5-4-20 · IFR Quick-Review p. 46",
+   "question": "What is the circling radius for Category A and B with a circling MDA of 1,000 ft MSL or less (current criteria)?",
+   "answer": "Category A: 1.3 NM; Category B: 1.7 NM (C: 2.7, D: 3.6, E: 4.5), measured from each runway end, increasing with higher MDAs. Older procedures used A 1.3, B 1.5, C 1.7, D 2.3, E 4.5 NM."
+  },
+  {
+   "id": "ifr-144",
+   "deck": "instrument-deep",
+   "category": "Charts & Lighting",
+   "reference": "TPP legend · IFR Quick-Review p. 49",
+   "question": "What does an underlined NAVAID frequency on an approach chart mean?",
+   "answer": "No voice is transmitted on that frequency."
+  },
+  {
+   "id": "ifr-145",
+   "deck": "instrument-deep",
+   "category": "Charts & Lighting",
+   "reference": "TPP legend · IFR Quick-Review p. 49",
+   "question": "On SID/STAR charts, what do a line above, below, or both above and below an altitude mean?",
+   "answer": "Line above: at or below. Line below: at or above. Lines above and below: mandatory (cross at). Two altitudes stacked with lines form a mandatory block."
+  },
+  {
+   "id": "ifr-146",
+   "deck": "instrument-deep",
+   "category": "Charts & Lighting",
+   "reference": "TPP legend · IFR Quick-Review p. 51",
+   "question": "On RNAV approach charts, what does gray shading under the visual segment in the profile mean?",
+   "answer": "The visual segment below the MDA/DA is clear of obstacles on a 34:1 slope. No shading means it isn't, or a \"Visual Segment - Obstacles\" note applies."
+  },
+  {
+   "id": "ifr-147",
+   "deck": "instrument-deep",
+   "category": "Charts & Lighting",
+   "reference": "AIM 2-1-5 · IFR Quick-Review p. 53",
+   "question": "How do runway centerline lights indicate remaining runway?",
+   "answer": "White until the last 3,000 ft; alternating red and white for the next 2,000 ft; all red for the last 1,000 ft."
+  },
+  {
+   "id": "ifr-148",
+   "deck": "instrument-deep",
+   "category": "Charts & Lighting",
+   "reference": "14 CFR 91.129(e) · IFR Quick-Review p. 53",
+   "question": "At an airport in Class B, C or D airspace, what does the regulation say about flying a VGSI?",
+   "answer": "When approaching a runway served by a VGSI, maintain an altitude at or above the glidepath until a lower altitude is necessary for a safe landing."
+  },
+  {
+   "id": "ifr-149",
+   "deck": "instrument-deep",
+   "category": "Charts & Lighting",
+   "reference": "AIM 2-1-2 · IFR Quick-Review p. 53",
+   "question": "What range and obstacle clearance does a PAPI provide?",
+   "answer": "Visible about 5 miles by day and 20 at night; obstacle clearance within +/-10 degrees of the extended centerline out to 3.4 NM. (VASI: out to 4 NM.)"
+  },
+  {
+   "id": "ifr-150",
+   "deck": "instrument-deep",
+   "category": "Reference & Mnemonics",
+   "reference": "14 CFR 1.1; 61.57(b); 91.209 · IFR Quick-Review p. 55",
+   "question": "What are the three regulatory definitions of night and what does each govern?",
+   "answer": "(1) Sunset to sunrise: position lights and night Special VFR rules. (2) End of evening civil twilight to beginning of morning civil twilight: logging night time and general \"night.\" (3) 1 hour after sunset to 1 hour before sunrise: night currency to carry passengers."
+  },
+  {
+   "id": "ifr-151",
+   "deck": "instrument-deep",
+   "category": "Reference & Mnemonics",
+   "reference": "AIM (time conventions) · IFR Quick-Review p. 55",
+   "question": "How do you convert Eastern, Central, Mountain and Pacific time to UTC?",
+   "answer": "Add 5, 6, 7, 8 hours in standard time; 4, 5, 6, 7 hours in daylight time. Example: 1400 EST = 1900Z."
+  },
+  {
+   "id": "ifr-152",
+   "deck": "instrument-deep",
+   "category": "Reference & Mnemonics",
+   "reference": "PHAK ch. 16 · IFR Quick-Review p. 55",
+   "question": "What is the 1-in-60 rule?",
+   "answer": "One degree off course is about 1 NM off at 60 NM (about 100 ft per NM). Example: 2 NM off after 30 NM = 4 degrees; turn 8 degrees to rejoin in another 30 NM."
+  },
+  {
+   "id": "ifr-153",
+   "deck": "instrument-deep",
+   "category": "Reference & Mnemonics",
+   "reference": "14 CFR 91.107; PHAK ch. 2 · IFR Quick-Review p. 39",
+   "question": "What does the SAFETY passenger briefing mnemonic stand for?",
+   "answer": "Seat belts/harnesses; Air vents and environmental controls (and feeling unwell); Fire extinguisher; Exits and emergency evacuation/survival gear; Traffic (scanning, pointing out) and talking (sterile cockpit); Your questions."
   },
   {
    "id": "cfi-1",
